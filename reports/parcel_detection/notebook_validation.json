@@ -1,0 +1,31 @@
+{
+  "cells": 25,
+  "code_cells": 15,
+  "all_code_cells_compile": true,
+  "embedded_files": 20,
+  "embedded_source_hashes": {
+    "phase2c/acquire.py": "8ea43811ee241d09e5b35f930f3046c8b0f2fc7839306e54eff75e42d00015f9",
+    "phase2c/dataset.py": "e3dca65a22a4fef340e9e1e2a6a1cb2c47602295d9b089233fe76a9fcc7ff3b1",
+    "phase2c/experiment.py": "307a6fc3f30028109976d84883845994e88ed244b877dc0fa8d053c1ec8963da",
+    "phase2c/inference.py": "f1e7197232b23b5b91478a16842d671e1ac28eb21bcc1bc7b0b4a28f1ca25412",
+    "phase2c/local.py": "f1b9374227f4fbd016b5014bdf18a889e53d762b2505ecd5e5b9e54f86e49995",
+    "phase2c/reporting.py": "f274e2ae6cbb7df2c903b849e6f8ca5c8ccbe88bf55dbb4871541068eab6fa88",
+    "phase2c/__init__.py": "39531c1cf940c503744f89d76b60686966598c4cbbddf8131adb64de8692b4c5",
+    "conveyor/__init__.py": "42d8a6593296b6090e6a266728b8d9ee1a7c76d41813143edf80a5433a620c70",
+    "conveyor/geometry.py": "473e46c51c44ce6230cd688a7c6f1eb4636a974bb6495020b36b6916cd2f1034",
+    "conveyor/evaluation.py": "22a95ea090250c4fd7c58685811cfc7e2793dbecf1d4f4943523bd21846ad4d8",
+    "conveyor/stabilization.py": "de6eeea6dd249e793feeee55b0e0f0c276e476aaec597d98663f9edf7e643577",
+    "assets/local_annotations.json": "b429f73bd95057b14aa95014ca8342b5953c436b6d811485c855b650ccb1c66c",
+    "assets/object_review.csv": "654dfbeb1e5c4831a2b63fc3558b6617aee3bb71088b835b153191e13dbe7f34",
+    "assets/frame_review.csv": "e6d0cef18c30fc6a0c69a66a46cf8b00357bb63dbf8d53f00e3fc358d964f925",
+    "assets/stabilization_config.json": "e8e9f88303e494d18139093f4135f3c1bf18b8b7aa3e268459bbf2e1b34aab91",
+    "assets/training_config.json": "962b57d83d7039bda3580e4e875d43c0517dd5d770cc4d0f5e8963bd3f8afa50",
+    "assets/classical_performance.json": "02a6edfa72c3f4aa6a30630adfffa2c16c40795cec38c4e09a5584d4f9fb6a1e",
+    "assets/classical_hardware.json": "42ba5b43c4f10294d86a13d381ee5dbc3121cb9a23ea3498fefe18d36a739b14",
+    "assets/dataset_attribution.md": "541db98c400ec68e96c733f0543d7a1ded16b677fcd1eba21f73c51c9087aa6d",
+    "assets/classical_cache.json": "1473f406d7d22dc0d9746ee3b0ae38e7dfa376b237e894d001ee2c8712aebdca"
+  },
+  "notebook_sha256": "25b428cf11894c14de4e62e72ac6df647224bea8045a753b43133877435356eb",
+  "gpu_execution_status": "NOT_EXECUTED_HERE",
+  "note": "JSON/code compilation is not an executed GPU/Colab validation."
+}

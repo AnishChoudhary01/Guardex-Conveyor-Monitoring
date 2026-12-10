@@ -1,0 +1,11 @@
+approach,precision,recall,f1,tp,fp,fn,merged_detections,duplicate_detections,pipeline_ms,timing_source
+mog2,0.1896551724137931,0.15714285714285714,0.171875,22,94,118,32,0,56.95076081657852,"Preserved Phase 2 run; different run/software, historical timing"
+temporal,0.23846153846153847,0.22142857142857142,0.22962962962962963,31,99,109,30,1,33.12542896183903,"Preserved Phase 2 run; different run/software, historical timing"
+edges,0.0,0.0,0.0,0,1,140,0,0,36.563935604250275,"Preserved Phase 2 run; different run/software, historical timing"
+appearance,0.1791044776119403,0.08571428571428572,0.11594202898550725,12,55,128,23,0,112.15718058148141,"Preserved Phase 2 run; different run/software, historical timing"
+reference,0.057692307692307696,0.02142857142857143,0.03125,3,49,137,17,0,81.21064906470633,"Preserved Phase 2 run; different run/software, historical timing"
+fusion,0.047619047619047616,0.014285714285714285,0.02197802197802198,2,40,138,15,0,90.04678688255207,"Preserved Phase 2 run; different run/software, historical timing"
+fusion_watershed,0.11290322580645161,0.05,0.06930693069306931,7,55,133,20,1,101.1816634297316,"Preserved Phase 2 run; different run/software, historical timing"
+mog2_unstabilized,0.2616822429906542,0.2,0.22672064777327935,28,79,112,20,0,26.69348909790918,"Preserved Phase 2 run; different run/software, historical timing"
+YOLOv8n raw_compensated,0.38095238095238093,0.22857142857142856,0.2857142857142857,32,52,108,0,0,513.4975538324102,Current full-video CPU run
+YOLOv8n stabilized,0.35454545454545455,0.2785714285714286,0.312,39,71,101,0,0,445.5325742745201,Current full-video CPU run

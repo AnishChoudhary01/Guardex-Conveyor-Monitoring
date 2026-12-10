@@ -1,0 +1,14 @@
+{
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "ultralytics": "8.3.253",
+    "onnx": "1.19.1",
+    "numpy": "2.4.6",
+    "opencv-python": "4.14.0.94",
+    "matplotlib": "3.10.0"
+  },
+  "execution_scope": "GPU training/evaluation and model export only; CPU benchmarking stays local",
+  "gpu": "Tesla T4",
+  "gpu_vram_bytes": 15637086208
+}

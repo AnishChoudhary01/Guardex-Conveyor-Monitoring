@@ -1,0 +1,17 @@
+{
+  "640": {
+    "path": "/content/drive/MyDrive/GuardexPhase2C/run_20261210_120217_utc/exports/640/best.onnx",
+    "bytes": 12238385,
+    "sha256": "a68958b96c1e477e71870d808676c0cddde22852dbc8e627d759af4aee797aef"
+  },
+  "512": {
+    "path": "/content/drive/MyDrive/GuardexPhase2C/run_20261210_120217_utc/exports/512/best.onnx",
+    "bytes": 12177905,
+    "sha256": "282b77a5bd675118458d59ad3746f4df9b1342b9ba1dbf44c9d35fbdb909cf15"
+  },
+  "416": {
+    "path": "/content/drive/MyDrive/GuardexPhase2C/run_20261210_120217_utc/exports/416/best.onnx",
+    "bytes": 12141361,
+    "sha256": "eb7b93453d7d565b6630d9b975d87d870a70a4e8c01a741780bc870ab63bb5e1"
+  }
+}

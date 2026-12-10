@@ -1,0 +1,10 @@
+Package-seg
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Original dataset: factorypackage, factory_package Dataset (2024).
+https://universe.roboflow.com/factorypackage/factory_package
+
+Ultralytics revised the instance masks, including stationary parcels,
+and grouped images by recording for the updated splits.

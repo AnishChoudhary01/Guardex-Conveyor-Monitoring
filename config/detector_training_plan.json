@@ -1,0 +1,48 @@
+{
+  "status": "PROPOSAL_ONLY_AWAITING_APPROVAL",
+  "research_date": "2026-12-10",
+  "downloads_authorized": false,
+  "training_authorized": false,
+  "model": {"architecture": "YOLOv8n", "initial_weights": "yolov8n.pt", "task": "detect", "classes": {"0": "parcel"}},
+  "primary_dataset": {
+    "name": "Ultralytics Package-Seg",
+    "documentation": "https://docs.ultralytics.com/datasets/segment/package-seg/",
+    "reported_license": "CC-BY-4.0",
+    "reported_images": 2197,
+    "reported_splits": {"train": 1638, "validation": 267, "test": 292},
+    "reported_archive_mb": 109,
+    "format": "YOLO instance polygons; convert each instance to an axis-aligned detection bbox",
+    "planned_mapping": {"package": "parcel"},
+    "archive_not_downloaded": true,
+    "release_hash": null,
+    "gate": "After approval, verify archive licence, recording groups, augmentation parents, instance annotations, counts and hashes before accepting the source. Do not inspect test images."
+  },
+  "local_data": {
+    "source": "data/annotations/conveyor/annotations.json",
+    "status": "UNVERIFIED_DO_NOT_TRAIN",
+    "human_review": "reports/dataset_research/ANNOTATION_REVIEW.md",
+    "proposed_train_frame_range": [0, 90],
+    "proposed_guard_frame_range": [91, 149],
+    "proposed_development_frame_range": [150, 180],
+    "unused_legacy_guard_range": [181, 239],
+    "legacy_benchmark_frame_range": [240, 606],
+    "legacy_benchmark_status": "Previously viewed and scored. No training/augmentation/calibration images from this entire segment; not a new untouched test.",
+    "optional_additional_train_annotation_frames": [7, 22, 37, 52, 67, 82],
+    "optional_additional_development_annotation_frames": [157, 172],
+    "policy": "Approve/correct every retained instance and resolve ignored parcels before any YOLO export. Standard YOLO detection labels have no direct per-box ignore flag. Additional frames are a proposal, not extracted/labelled now."
+  },
+  "sealed_evaluation": {
+    "external": "Keep Package-Seg official test recording group separate and uninspected; accept grouping only after metadata/dedup audit. No confidence, NMS, resolution, epoch or augmentation selection on it.",
+    "local": "A new separately recorded video is required for a genuinely unseen local test. No such recording is available yet.",
+    "pretrained_overlap": "Undocumented overlap between external test images and pretraining corpora cannot be ruled out; do not assert otherwise."
+  },
+  "planned_runs": [
+    {"name": "smoke_test", "model": "YOLOv8n", "imgsz": 416, "epochs": 2, "batch": 8, "purpose": "Validate verified labels, class mapping, GPU memory and epoch time after approval"},
+    {"name": "external_transfer_416", "model": "YOLOv8n", "imgsz": 416, "epochs_max": 100, "patience": 15, "batch": 8, "amp": true},
+    {"name": "external_transfer_640", "model": "YOLOv8n", "imgsz": 640, "epochs_max": 100, "patience": 15, "batch": 8, "amp": true},
+    {"name": "verified_local_adaptation", "status": "Conditional on corrected labels and sufficient diversity; tiny local dataset may be inadequate", "epochs_max": 20, "patience": 5, "initial_learning_rate": 0.0001, "external_replay_fraction_target": 0.75}
+  ],
+  "augmentation_proposal": {"degrees_max": 5, "translate_max": 0.05, "scale_range_fraction": 0.2, "hsv_h": 0.01, "hsv_s": 0.2, "hsv_v": 0.2, "horizontal_flip_probability": 0.0, "vertical_flip_probability": 0.0, "mosaic": 0.0, "mixup": 0.0, "note": "Planning values, not a tested executable Ultralytics config. Preserve instance labels after geometric transforms; no augmentation in validation/test."},
+  "inference_proposal": {"baseline": "CPU PyTorch FP32 batch 1", "export": "ONNX FP32 static shape, batch 1; validate output and NMS parity", "optional_int8": "Only after FP32 parity; use training-only representative calibration data and re-evaluate accuracy and speed", "stabilization": "Keep existing module unchanged. Compare stabilized ROI inference with raw-image detection plus coordinate compensation; neither path implemented now."},
+  "resource_budget_estimates_not_benchmarks": {"gpu_vram_gb_target": [8, 16], "host_ram_gb_target": 12, "free_disk_gb_target": [10, 15], "per_100_epoch_run_minutes_rough": [20, 120], "two_resolution_runs_gpu_hours_rough": [1, 4], "note": "Unmeasured estimates for about 1.6k training images on an available T4-class GPU. Start with a short epoch-timing pilot; Colab hardware, quotas and availability are not guaranteed. No CPU training-time or inference-FPS promise."}
+}

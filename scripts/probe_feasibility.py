@@ -1,4 +1,4 @@
-"""Exploratory Phase 1 masks and background motion; not a parcel detector."""
+"""Exploratory Video inspection masks and background motion; not a parcel detector."""
 import json
 from pathlib import Path
 
@@ -7,7 +7,7 @@ import numpy as np
 
 
 def main():
-    root = Path('reports/phase1')
+    root = Path('reports/video_inspection')
     cap = cv2.VideoCapture('data/input.mp4')
     if not cap.isOpened():
         raise SystemExit('Cannot open data/input.mp4')

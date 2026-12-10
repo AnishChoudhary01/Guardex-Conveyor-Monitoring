@@ -1,0 +1,39 @@
+{
+  "split": "val",
+  "device": "GPU",
+  "precision": 0.5048586572438163,
+  "recall": 0.35419894638983573,
+  "f1": 0.4163176106355855,
+  "map50": 0.3701692771397035,
+  "map50_95": 0.1941363588716422,
+  "instance_counts_iou50": {
+    "tp": 1143,
+    "fp": 1121,
+    "fn": 2084,
+    "merged_detections": 182,
+    "duplicate_detections": 34,
+    "ignored_predictions": 0,
+    "ground_truth": 3227,
+    "frames": 267,
+    "precision": 0.5048586572438163,
+    "recall": 0.35419894638983573,
+    "f1": 0.4163176106355855,
+    "mean_matched_iou": 0.7961018971773359,
+    "recall_by_appearance": {
+      "parcel": {
+        "matched": 1143,
+        "total": 3227,
+        "recall": 0.35419894638983573
+      }
+    }
+  },
+  "frozen_configuration": {
+    "weights_sha256": "826e89a8e275f08a83185db5d874e728c5c2570e8263107f38d18bce7aadad49",
+    "imgsz": 640,
+    "confidence": 0.25,
+    "nms_iou": 0.6,
+    "dataset_integrity_manifest_sha256": "34722dcf30ede4dd1672427e4edeb8f7e2bef3b61c2f660f3777a0ce87fb0963"
+  },
+  "plots_and_predictions": "/content/drive/MyDrive/GuardexPhase2C/run_20261210_120217_utc/gpu_evaluation/val_640_ead0e062",
+  "note": "P/R/F1 at predeclared confidence 0.25 and IoU 0.50; mAP/PR curves use confidence-ranked official GPU validation. No test tuning or CPU benchmarking."
+}

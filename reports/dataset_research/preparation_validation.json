@@ -1,0 +1,13 @@
+{
+  "previews": 40,
+  "overview_sheets": 5,
+  "pending_object_reviews": 267,
+  "pending_frame_reviews": 40,
+  "source_annotations_match_phase2_evaluation_hash": true,
+  "all_image_hashes_match": true,
+  "all_boxes_in_bounds": true,
+  "review_ledgers_unchanged_on_rerun": true,
+  "local_markdown_links_resolve": true,
+  "model_training_executed": false,
+  "external_datasets_downloaded": false
+}

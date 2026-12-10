@@ -1,0 +1,30 @@
+{
+  "phase": "2C",
+  "dataset_preparation": "EXECUTED_AND_VALIDATED",
+  "colab_notebook": "PREPARED_CODE_COMPILED_NOT_GPU_EXECUTED",
+  "training": "PENDING_USER_COLAB_EXECUTION",
+  "weights": "NOT_AVAILABLE_BEFORE_TRAINING",
+  "onnx": "NOT_AVAILABLE_BEFORE_TRAINING",
+  "neural_metrics_and_benchmarks": "NOT_MEASURED",
+  "local_fine_tuning": "NOT_STARTED_REQUIRES_SEPARATE_APPROVAL",
+  "phase3": "NOT_READY_TO_RECOMMEND_WITHOUT_TRAINED_EVALUATION",
+  "local_gpu_cli": null,
+  "pytorch_installed_here": false,
+  "local_labels": "PROVISIONAL_UNVERIFIED",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpus": 4,
+    "packages": {
+      "torch": null,
+      "ultralytics": null,
+      "onnx": null,
+      "onnxruntime": null,
+      "numpy": "2.5.5",
+      "opencv-python": "4.14.0.94",
+      "imageio-ffmpeg": null
+    },
+    "benchmark_device": "CPU, actual host; not an edge-device measurement",
+    "algorithm_threads": 1
+  }
+}

@@ -1,0 +1,4 @@
+split,images,instances,empty_label_images
+train,1638,6220,63
+val,267,3227,0
+test,292,2389,0

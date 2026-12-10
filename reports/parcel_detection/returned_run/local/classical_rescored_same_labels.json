@@ -1,0 +1,1252 @@
+{
+  "label_verification": {
+    "status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+    "verified_frames": [],
+    "source_annotations_sha256": "4913380af9b2650ed614ac18c3ecfd6e5c9a66924b773a3753b2cb94f843b987",
+    "total_frames": 40,
+    "legacy_exposed_recording": true,
+    "note": "No reviewer-signed complete frame is assumed verified. Partial review does not turn the aggregate into ground truth."
+  },
+  "results": [
+    {
+      "method": "mog2",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 1,
+            "fp": 22,
+            "fn": 76,
+            "merged_detections": 10,
+            "duplicate_detections": 0,
+            "ignored_predictions": 2,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.043478260869565216,
+            "recall": 0.012987012987012988,
+            "f1": 0.02,
+            "mean_matched_iou": 0.6650465780778549,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 39,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 1,
+                "total": 25,
+                "recall": 0.04
+              },
+              "carton": {
+                "matched": 0,
+                "total": 13,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 3,
+            "fp": 6,
+            "fn": 15,
+            "merged_detections": 3,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.16666666666666666,
+            "f1": 0.2222222222222222,
+            "mean_matched_iou": 0.7657118839712456,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 3,
+                "total": 6,
+                "recall": 0.5
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 22,
+            "fp": 94,
+            "fn": 118,
+            "merged_detections": 32,
+            "duplicate_detections": 0,
+            "ignored_predictions": 1,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.1896551724137931,
+            "recall": 0.15714285714285714,
+            "f1": 0.171875,
+            "mean_matched_iou": 0.6531148464246471,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 10,
+                "total": 47,
+                "recall": 0.2127659574468085
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 6,
+                "total": 44,
+                "recall": 0.13636363636363635
+              },
+              "white_carton": {
+                "matched": 6,
+                "total": 33,
+                "recall": 0.18181818181818182
+              },
+              "mixed_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    },
+    {
+      "method": "temporal",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 4,
+            "fp": 28,
+            "fn": 73,
+            "merged_detections": 16,
+            "duplicate_detections": 0,
+            "ignored_predictions": 2,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.125,
+            "recall": 0.05194805194805195,
+            "f1": 0.07339449541284404,
+            "mean_matched_iou": 0.5357313015584848,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 3,
+                "total": 39,
+                "recall": 0.07692307692307693
+              },
+              "blue_wrapping": {
+                "matched": 1,
+                "total": 25,
+                "recall": 0.04
+              },
+              "carton": {
+                "matched": 0,
+                "total": 13,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 3,
+            "fp": 6,
+            "fn": 15,
+            "merged_detections": 4,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.16666666666666666,
+            "f1": 0.2222222222222222,
+            "mean_matched_iou": 0.7768991024594504,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 3,
+                "total": 6,
+                "recall": 0.5
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 31,
+            "fp": 99,
+            "fn": 109,
+            "merged_detections": 30,
+            "duplicate_detections": 1,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.23846153846153847,
+            "recall": 0.22142857142857142,
+            "f1": 0.22962962962962963,
+            "mean_matched_iou": 0.6692236342085395,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 20,
+                "total": 47,
+                "recall": 0.425531914893617
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 3,
+                "total": 44,
+                "recall": 0.06818181818181818
+              },
+              "white_carton": {
+                "matched": 6,
+                "total": 33,
+                "recall": 0.18181818181818182
+              },
+              "mixed_wrapping": {
+                "matched": 2,
+                "total": 8,
+                "recall": 0.25
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    },
+    {
+      "method": "edges",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 77,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_matched_iou": null,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 39,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 25,
+                "recall": 0.0
+              },
+              "carton": {
+                "matched": 0,
+                "total": 13,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_matched_iou": null,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 6,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 140,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_matched_iou": null,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 47,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 44,
+                "recall": 0.0
+              },
+              "white_carton": {
+                "matched": 0,
+                "total": 33,
+                "recall": 0.0
+              },
+              "mixed_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    },
+    {
+      "method": "appearance",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 4,
+            "fp": 27,
+            "fn": 73,
+            "merged_detections": 11,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.12903225806451613,
+            "recall": 0.05194805194805195,
+            "f1": 0.07407407407407407,
+            "mean_matched_iou": 0.6663119128740115,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 2,
+                "total": 39,
+                "recall": 0.05128205128205128
+              },
+              "blue_wrapping": {
+                "matched": 2,
+                "total": 25,
+                "recall": 0.08
+              },
+              "carton": {
+                "matched": 0,
+                "total": 13,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 0,
+            "fp": 12,
+            "fn": 18,
+            "merged_detections": 3,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_matched_iou": null,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 6,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 12,
+            "fp": 55,
+            "fn": 128,
+            "merged_detections": 23,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.1791044776119403,
+            "recall": 0.08571428571428572,
+            "f1": 0.11594202898550725,
+            "mean_matched_iou": 0.6604252689688549,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 3,
+                "total": 47,
+                "recall": 0.06382978723404255
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 7,
+                "total": 44,
+                "recall": 0.1590909090909091
+              },
+              "white_carton": {
+                "matched": 2,
+                "total": 33,
+                "recall": 0.06060606060606061
+              },
+              "mixed_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    },
+    {
+      "method": "reference",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 5,
+            "fp": 27,
+            "fn": 72,
+            "merged_detections": 14,
+            "duplicate_detections": 0,
+            "ignored_predictions": 1,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.15625,
+            "recall": 0.06493506493506493,
+            "f1": 0.09174311926605505,
+            "mean_matched_iou": 0.6891513745462966,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 39,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 25,
+                "recall": 0.0
+              },
+              "carton": {
+                "matched": 5,
+                "total": 13,
+                "recall": 0.38461538461538464
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 18,
+            "merged_detections": 2,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_matched_iou": null,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 6,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 3,
+            "fp": 49,
+            "fn": 137,
+            "merged_detections": 17,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.057692307692307696,
+            "recall": 0.02142857142857143,
+            "f1": 0.03125,
+            "mean_matched_iou": 0.6679290651819981,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 47,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 44,
+                "recall": 0.0
+              },
+              "white_carton": {
+                "matched": 3,
+                "total": 33,
+                "recall": 0.09090909090909091
+              },
+              "mixed_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    },
+    {
+      "method": "fusion",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 6,
+            "fp": 15,
+            "fn": 71,
+            "merged_detections": 13,
+            "duplicate_detections": 0,
+            "ignored_predictions": 1,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.2857142857142857,
+            "recall": 0.07792207792207792,
+            "f1": 0.12244897959183673,
+            "mean_matched_iou": 0.6570467237464394,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 39,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 25,
+                "recall": 0.0
+              },
+              "carton": {
+                "matched": 6,
+                "total": 13,
+                "recall": 0.46153846153846156
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 18,
+            "merged_detections": 1,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_matched_iou": null,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 6,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 2,
+            "fp": 40,
+            "fn": 138,
+            "merged_detections": 15,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.047619047619047616,
+            "recall": 0.014285714285714285,
+            "f1": 0.02197802197802198,
+            "mean_matched_iou": 0.6200878020728319,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 47,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 44,
+                "recall": 0.0
+              },
+              "white_carton": {
+                "matched": 2,
+                "total": 33,
+                "recall": 0.06060606060606061
+              },
+              "mixed_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    },
+    {
+      "method": "fusion_watershed",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 8,
+            "fp": 36,
+            "fn": 69,
+            "merged_detections": 18,
+            "duplicate_detections": 1,
+            "ignored_predictions": 0,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.18181818181818182,
+            "recall": 0.1038961038961039,
+            "f1": 0.1322314049586777,
+            "mean_matched_iou": 0.5898897447675313,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 39,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 3,
+                "total": 25,
+                "recall": 0.12
+              },
+              "carton": {
+                "matched": 5,
+                "total": 13,
+                "recall": 0.38461538461538464
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 18,
+            "merged_detections": 1,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "mean_matched_iou": null,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 6,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 7,
+            "fp": 55,
+            "fn": 133,
+            "merged_detections": 20,
+            "duplicate_detections": 1,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.11290322580645161,
+            "recall": 0.05,
+            "f1": 0.06930693069306931,
+            "mean_matched_iou": 0.6451826019268728,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 0,
+                "total": 47,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 1,
+                "total": 8,
+                "recall": 0.125
+              },
+              "dark_wrapping": {
+                "matched": 3,
+                "total": 44,
+                "recall": 0.06818181818181818
+              },
+              "white_carton": {
+                "matched": 3,
+                "total": 33,
+                "recall": 0.09090909090909091
+              },
+              "mixed_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    },
+    {
+      "method": "mog2_unstabilized",
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 5,
+            "fp": 43,
+            "fn": 72,
+            "merged_detections": 7,
+            "duplicate_detections": 0,
+            "ignored_predictions": 3,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.10416666666666667,
+            "recall": 0.06493506493506493,
+            "f1": 0.08,
+            "mean_matched_iou": 0.6256711534545664,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 1,
+                "total": 39,
+                "recall": 0.02564102564102564
+              },
+              "blue_wrapping": {
+                "matched": 3,
+                "total": 25,
+                "recall": 0.12
+              },
+              "carton": {
+                "matched": 1,
+                "total": 13,
+                "recall": 0.07692307692307693
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 15,
+            "merged_detections": 2,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.6,
+            "recall": 0.16666666666666666,
+            "f1": 0.2608695652173913,
+            "mean_matched_iou": 0.8400920660856365,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 3,
+                "total": 6,
+                "recall": 0.5
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 28,
+            "fp": 79,
+            "fn": 112,
+            "merged_detections": 20,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.2616822429906542,
+            "recall": 0.2,
+            "f1": 0.22672064777327935,
+            "mean_matched_iou": 0.6751388724717059,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 14,
+                "total": 47,
+                "recall": 0.2978723404255319
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 3,
+                "total": 44,
+                "recall": 0.06818181818181818
+              },
+              "white_carton": {
+                "matched": 11,
+                "total": 33,
+                "recall": 0.3333333333333333
+              },
+              "mixed_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "timing": "Use preserved original timing only on its recorded Windows hardware; no cross-host speed-up claim."
+    }
+  ]
+}

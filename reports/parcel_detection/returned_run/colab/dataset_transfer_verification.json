@@ -1,0 +1,21 @@
+{
+  "archive_sha256": null,
+  "integrity_manifest_sha256": "34722dcf30ede4dd1672427e4edeb8f7e2bef3b61c2f660f3777a0ce87fb0963",
+  "input_kind": "drive_folder",
+  "images": {
+    "test": 292,
+    "train": 1638,
+    "val": 267
+  },
+  "labels": {
+    "test": 292,
+    "train": 1638,
+    "val": 267
+  },
+  "payload_files_verified": 4403,
+  "all_payload_hashes_match": true,
+  "source_downloads": false,
+  "polygons_converted": false,
+  "splits_regenerated": false,
+  "verification": "Basic packaged-file integrity only; full preprocessing/label/leakage audit was completed locally."
+}

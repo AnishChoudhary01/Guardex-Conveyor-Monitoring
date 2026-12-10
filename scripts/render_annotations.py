@@ -7,7 +7,7 @@ import numpy as np
 
 
 def main():
-    root = Path('data/annotations/phase2')
+    root = Path('data/annotations/conveyor')
     records = json.loads((root / 'annotations.json').read_text())['frames']
     tiles = []
     for record in records:

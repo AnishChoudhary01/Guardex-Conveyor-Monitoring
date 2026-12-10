@@ -1,0 +1,18 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpus": 4,
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "ultralytics": "8.3.253",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.5.4",
+    "opencv-python": "4.14.0.94",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "benchmark_device": "CPU, actual host; not an edge-device measurement",
+  "algorithm_threads": 1,
+  "cpu_model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+  "physical_ram_bytes": 8358518784
+}

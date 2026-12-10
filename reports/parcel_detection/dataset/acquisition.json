@@ -1,0 +1,29 @@
+{
+  "acquired_at_utc": "2026-12-10T07:12:58.846505+00:00",
+  "documentation_url": "https://docs.ultralytics.com/datasets/segment/package-seg/",
+  "config_url": "https://raw.githubusercontent.com/ultralytics/ultralytics/main/ultralytics/cfg/datasets/package-seg.yaml",
+  "config_sha256": "22c559520dd7c11b33cc7ff3dc616175be0533e4f218e2e710f1842fca55c1d9",
+  "archive": {
+    "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/package-seg.zip",
+    "bytes": 108838220,
+    "http_headers": {
+      "Content-Length": "108838220",
+      "ETag": "\"0x8DF5515BE350A89\"",
+      "Last-Modified": "Tue, 08 Dec 2026 10:26:38 GMT"
+    },
+    "sha256": "aa8364832974349fed7d3115adc54a220003bae07e62ffde87b2a80cd5e04fbd"
+  },
+  "zip_crc_ok": true,
+  "archive_file_count": 4396,
+  "expected_counts_from_fetched_config": {
+    "train": 1638,
+    "val": 267,
+    "test": 292
+  },
+  "dataset_licence_declaration": "CC BY 4.0",
+  "creator": "factorypackage, factory_package Dataset, 2024; curated release by Ultralytics",
+  "upstream_source": "https://universe.roboflow.com/factorypackage/factory_package",
+  "licence_source": "https://raw.githubusercontent.com/ultralytics/ultralytics/main/ultralytics/cfg/datasets/package-seg.yaml",
+  "licence_terms_url": "https://creativecommons.org/licenses/by/4.0/",
+  "integrity_note": "SHA256 pins these downloaded bytes; no independent publisher digest/signature has been verified."
+}

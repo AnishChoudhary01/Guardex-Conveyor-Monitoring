@@ -1,0 +1,83 @@
+{
+  "archive_sha256": "aa8364832974349fed7d3115adc54a220003bae07e62ffde87b2a80cd5e04fbd",
+  "split_statistics": {
+    "train": {
+      "images": 1638,
+      "instances": 6220,
+      "empty_label_images": 63,
+      "recording_groups": {
+        "UNRESOLVED": 1638
+      },
+      "width_range": [
+        640,
+        640
+      ],
+      "height_range": [
+        640,
+        640
+      ]
+    },
+    "val": {
+      "images": 267,
+      "instances": 3227,
+      "empty_label_images": 0,
+      "recording_groups": {
+        "Wugu": 267
+      },
+      "width_range": [
+        640,
+        640
+      ],
+      "height_range": [
+        640,
+        640
+      ]
+    },
+    "test": {
+      "images": 292,
+      "instances": 2389,
+      "empty_label_images": 0,
+      "recording_groups": {
+        "ZL_2023_07_18": 292
+      },
+      "width_range": [
+        640,
+        640
+      ],
+      "height_range": [
+        640,
+        640
+      ]
+    }
+  },
+  "source_label_formats": {
+    "polygon": 11836
+  },
+  "invalid_records": [],
+  "orphan_labels": [],
+  "cross_split_file_duplicates": [],
+  "cross_split_decoded_duplicates": [],
+  "cross_split_parent_collisions": [],
+  "cross_split_recording_collisions": [],
+  "near_duplicate_candidates": [],
+  "source_counts_match_fetched_config": true,
+  "training_ready": true,
+  "blocking_issues": [],
+  "same_split_duplicate_file_groups": 0,
+  "recording_group_note": "Heuristic filename inference plus publisher grouping, not proof of scene independence. pHash <=4 is a triage warning; visually similar packages can be false positives. Test images are decoded for automated integrity/hash checks only, not previewed or used for tuning.",
+  "test_previewed": false,
+  "classes": {
+    "0": "parcel"
+  },
+  "upstream_notice_paths": [
+    "LICENSE.txt"
+  ],
+  "prepared_output_validation": {
+    "images": 2197,
+    "label_files": 2197,
+    "instances": 11836,
+    "image_bytes_match_originals": true,
+    "five_column_single_class_boxes_valid": true,
+    "unexpected_files": 0
+  }
+}

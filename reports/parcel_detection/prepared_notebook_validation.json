@@ -1,0 +1,20 @@
+{
+  "notebook_sha256": "5407711214582d45761d69950145b8e6b5c44e3355a90f65e2fed8a97f2c14e6",
+  "dataset_zip_sha256": "ee00443d445be1daa7adcb298a5a3603231e2fc6b70b94f4f0b7f599f65c6f0a",
+  "cells": 17,
+  "all_code_and_embedded_modules_compile": true,
+  "approved_training_function_reused_verbatim": true,
+  "dataset_download_conversion_resplitting_in_colab": false,
+  "cpu_benchmark_in_colab": false,
+  "conveyor_video_evaluation_in_colab": false,
+  "gpu_executed_here": false,
+  "embedded_files": [
+    "parcel_detector/__init__.py",
+    "parcel_detector/portable.py",
+    "parcel_detector/experiment.py",
+    "parcel_detector/gpu_evaluation.py",
+    "conveyor/__init__.py",
+    "conveyor/geometry.py",
+    "conveyor/evaluation.py"
+  ]
+}

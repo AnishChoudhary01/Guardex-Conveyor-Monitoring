@@ -1,0 +1,8 @@
+# Layout template. Train with the generated absolute-path data.yaml returned by
+# parcel_detector.dataset, not this relative template (Ultralytics has a datasets_dir setting).
+path: data/parcel_dataset/package_detection
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: parcel

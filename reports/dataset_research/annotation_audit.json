@@ -1,0 +1,467 @@
+{
+  "annotation_sha256": "4913380af9b2650ed614ac18c3ecfd6e5c9a66924b773a3753b2cb94f843b987",
+  "frames": 40,
+  "scored_instances": 235,
+  "ignored_instances": 32,
+  "independently_human_verified_instances": null,
+  "review_status": "PENDING_INDEPENDENT_HUMAN_REVIEW",
+  "appearance_counts": {
+    "dark_wrapping": 92,
+    "blue_wrapping": 36,
+    "carton": 66,
+    "white_carton": 33,
+    "mixed_wrapping": 8
+  },
+  "split_counts": {
+    "tune": {
+      "frames": 13,
+      "scored": 77,
+      "ignored": 14,
+      "appearance": {
+        "dark_wrapping": 39,
+        "blue_wrapping": 25,
+        "carton": 13
+      }
+    },
+    "guard": {
+      "frames": 3,
+      "scored": 18,
+      "ignored": 3,
+      "appearance": {
+        "carton": 6,
+        "blue_wrapping": 3,
+        "dark_wrapping": 9
+      }
+    },
+    "evaluation": {
+      "frames": 24,
+      "scored": 140,
+      "ignored": 15,
+      "appearance": {
+        "carton": 47,
+        "blue_wrapping": 8,
+        "dark_wrapping": 44,
+        "white_carton": 33,
+        "mixed_wrapping": 8
+      }
+    }
+  },
+  "invalid_boxes": [],
+  "image_hash_mismatches": [],
+  "frame_review_triage": [
+    {
+      "frame": 0,
+      "legacy_split": "tune",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00000.jpg"
+    },
+    {
+      "frame": 15,
+      "legacy_split": "tune",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00015.jpg"
+    },
+    {
+      "frame": 30,
+      "legacy_split": "tune",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00030.jpg"
+    },
+    {
+      "frame": 45,
+      "legacy_split": "tune",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00045.jpg"
+    },
+    {
+      "frame": 60,
+      "legacy_split": "tune",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00060.jpg"
+    },
+    {
+      "frame": 75,
+      "legacy_split": "tune",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00075.jpg"
+    },
+    {
+      "frame": 90,
+      "legacy_split": "tune",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00090.jpg"
+    },
+    {
+      "frame": 105,
+      "legacy_split": "tune",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00105.jpg"
+    },
+    {
+      "frame": 120,
+      "legacy_split": "tune",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00120.jpg"
+    },
+    {
+      "frame": 135,
+      "legacy_split": "tune",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00135.jpg"
+    },
+    {
+      "frame": 150,
+      "legacy_split": "tune",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "inspect_bottom_edge_and_shadow_extent",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00150.jpg"
+    },
+    {
+      "frame": 165,
+      "legacy_split": "tune",
+      "flags": [
+        "image_boundary",
+        "inspect_bottom_edge_and_shadow_extent",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00165.jpg"
+    },
+    {
+      "frame": 180,
+      "legacy_split": "tune",
+      "flags": [
+        "image_boundary",
+        "inspect_bottom_edge_and_shadow_extent",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00180.jpg"
+    },
+    {
+      "frame": 195,
+      "legacy_split": "guard",
+      "flags": [
+        "image_boundary",
+        "inspect_bottom_edge_and_shadow_extent",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00195.jpg"
+    },
+    {
+      "frame": 210,
+      "legacy_split": "guard",
+      "flags": [
+        "image_boundary",
+        "inspect_bottom_edge_and_shadow_extent",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00210.jpg"
+    },
+    {
+      "frame": 225,
+      "legacy_split": "guard",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00225.jpg"
+    },
+    {
+      "frame": 240,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00240.jpg"
+    },
+    {
+      "frame": 255,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00255.jpg"
+    },
+    {
+      "frame": 270,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00270.jpg"
+    },
+    {
+      "frame": 285,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00285.jpg"
+    },
+    {
+      "frame": 300,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00300.jpg"
+    },
+    {
+      "frame": 315,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00315.jpg"
+    },
+    {
+      "frame": 330,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00330.jpg"
+    },
+    {
+      "frame": 345,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00345.jpg"
+    },
+    {
+      "frame": 360,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00360.jpg"
+    },
+    {
+      "frame": 375,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00375.jpg"
+    },
+    {
+      "frame": 390,
+      "legacy_split": "evaluation",
+      "flags": [
+        "bbox_overlap_not_proof_of_occlusion",
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00390.jpg"
+    },
+    {
+      "frame": 405,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00405.jpg"
+    },
+    {
+      "frame": 420,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00420.jpg"
+    },
+    {
+      "frame": 435,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00435.jpg"
+    },
+    {
+      "frame": 450,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00450.jpg"
+    },
+    {
+      "frame": 465,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00465.jpg"
+    },
+    {
+      "frame": 480,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00480.jpg"
+    },
+    {
+      "frame": 495,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00495.jpg"
+    },
+    {
+      "frame": 510,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00510.jpg"
+    },
+    {
+      "frame": 525,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00525.jpg"
+    },
+    {
+      "frame": 540,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00540.jpg"
+    },
+    {
+      "frame": 555,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00555.jpg"
+    },
+    {
+      "frame": 570,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00570.jpg"
+    },
+    {
+      "frame": 585,
+      "legacy_split": "evaluation",
+      "flags": [
+        "image_boundary",
+        "legacy_ignore_needs_human_decision"
+      ],
+      "annotation_status": "UNVERIFIED",
+      "preview": "annotation_previews/frame_00585.jpg"
+    }
+  ],
+  "notes": "Geometry and overlap checks are triage only, not semantic label validation. Existing annotations and images are never changed. CSV ledgers are not overwritten on rerun."
+}

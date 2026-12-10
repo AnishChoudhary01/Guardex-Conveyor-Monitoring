@@ -1,0 +1,9 @@
+# Separate Colab/CPU inference environment; preserve the classical requirements.
+# Colab supplies its CUDA-compatible torch/torchvision installation.
+ultralytics==8.3.253
+onnx==1.19.1
+onnxruntime==1.23.2
+numpy>=1.26,<3
+opencv-python>=4.10,<5
+matplotlib>=3.8,<4
+imageio-ffmpeg>=0.5,<0.7

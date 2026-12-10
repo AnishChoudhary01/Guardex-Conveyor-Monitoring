@@ -1,0 +1,7 @@
+{
+  "weights_sha256": "826e89a8e275f08a83185db5d874e728c5c2570e8263107f38d18bce7aadad49",
+  "imgsz": 640,
+  "confidence": 0.25,
+  "nms_iou": 0.6,
+  "dataset_integrity_manifest_sha256": "34722dcf30ede4dd1672427e4edeb8f7e2bef3b61c2f660f3777a0ce87fb0963"
+}

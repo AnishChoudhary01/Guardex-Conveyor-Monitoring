@@ -1,0 +1,26 @@
+{
+  "six_cpu_candidates_complete": true,
+  "onnx_square_input_parity_passed_all_sizes": true,
+  "native_frame_geometry_parity_passed": true,
+  "videos": [
+    "reports\\phase2c\\returned_run\\local\\raw_compensated_detection_h264.mp4",
+    "reports\\phase2c\\returned_run\\local\\stabilized_detection_h264.mp4"
+  ],
+  "frames_per_video": 607,
+  "invalid_camera_fits_per_video": 0,
+  "unit_tests_passed": 22,
+  "unit_test_command": ".venv/Scripts/python.exe -m unittest discover -s tests -q",
+  "local_annotation_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+  "local_fine_tuning_executed": false,
+  "required_deliverables_checked": [
+    "REPORT.md",
+    "local_comparison_PROVISIONAL.csv",
+    "validation_cpu_comparison.csv",
+    "comparison_00060_00180.jpg",
+    "comparison_00300_00480.jpg",
+    "colab/test_confusion_fixed_confidence.png",
+    "colab/test_BoxPR_curve.png",
+    "colab/results.png",
+    "requirements-cpu-measured.txt"
+  ]
+}

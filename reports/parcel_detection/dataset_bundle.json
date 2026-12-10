@@ -1,0 +1,21 @@
+{
+  "archive": "artifacts\\phase2c\\package_seg_parcel_prepared.zip",
+  "bytes": 107948754,
+  "size_mb_decimal": 107.948754,
+  "size_mib": 102.94795417785645,
+  "sha256": "ee00443d445be1daa7adcb298a5a3603231e2fc6b70b94f4f0b7f599f65c6f0a",
+  "split_counts": {
+    "test": 292,
+    "train": 1638,
+    "val": 267
+  },
+  "images": 2197,
+  "labels": 2197,
+  "instances": 11836,
+  "zip_crc_ok": true,
+  "payload_files": 4403,
+  "integrity_manifest_sha256": "34722dcf30ede4dd1672427e4edeb8f7e2bef3b61c2f660f3777a0ce87fb0963",
+  "preprocessing_repeated": false,
+  "splits_regenerated": false,
+  "approved_training_config_sha256": "962b57d83d7039bda3580e4e875d43c0517dd5d770cc4d0f5e8963bd3f8afa50"
+}

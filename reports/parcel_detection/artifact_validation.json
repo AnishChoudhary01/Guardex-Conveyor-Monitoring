@@ -1,0 +1,13 @@
+{
+  "notebook_cells": 25,
+  "code_cells_compile": true,
+  "notebook_contains_no_execution_outputs": true,
+  "embedded_helpers_match_current_source": true,
+  "local_report_links_valid": true,
+  "prepared_images": 2197,
+  "prepared_boxes": 11836,
+  "original_image_bytes_preserved": true,
+  "classical_comparison_reproduces_original_counts": true,
+  "unit_tests_passed": 16,
+  "gpu_training_executed": false
+}

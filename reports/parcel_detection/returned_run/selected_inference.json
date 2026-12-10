@@ -1,0 +1,489 @@
+{
+  "selected": {
+    "backend": "onnx",
+    "imgsz": 640,
+    "confidence": 0.25,
+    "nms_iou": 0.6,
+    "metrics_iou50_fixed_confidence": {
+      "tp": 1143,
+      "fp": 1121,
+      "fn": 2084,
+      "merged_detections": 182,
+      "duplicate_detections": 34,
+      "ignored_predictions": 0,
+      "ground_truth": 3227,
+      "frames": 267,
+      "precision": 0.5048586572438163,
+      "recall": 0.35419894638983573,
+      "f1": 0.4163176106355855,
+      "mean_matched_iou": 0.7961019897142224,
+      "recall_by_appearance": {
+        "parcel": {
+          "matched": 1143,
+          "total": 3227,
+          "recall": 0.35419894638983573
+        }
+      }
+    },
+    "average_precision": {
+      "map50": 0.370169219128226,
+      "map50_95": 0.1941363228248346,
+      "ultralytics_internal_precision_max_f1": 0.5825548922660476,
+      "ultralytics_internal_recall_max_f1": 0.3259993802293151,
+      "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+    },
+    "timing": {
+      "preprocess_ms": {
+        "mean": 23.256266668904573,
+        "median": 12.395650031976402,
+        "p95": 57.163620006758556
+      },
+      "forward_ms": {
+        "mean": 403.35158200313646,
+        "median": 259.642300021369,
+        "p95": 1233.2589899888255
+      },
+      "postprocess_ms": {
+        "mean": 1.387018661480397,
+        "median": 0.6724000559188426,
+        "p95": 2.140249928925178
+      },
+      "detection_ms": {
+        "mean": 427.9948673335214,
+        "median": 273.44265003921464,
+        "p95": 1336.1926200217558
+      },
+      "detection_fps": 2.3364766176523677
+    },
+    "timed_images": 150,
+    "warmup": 5,
+    "repeats": 3,
+    "timed_algorithm_threads": 1,
+    "model_bytes": 12238385,
+    "onnx_count_disagreements_vs_torch": 0,
+    "onnx_parity": {
+      "unmatched_boxes": 0,
+      "torch_boxes": 2264,
+      "max_coordinate_error_px": 0.00140380859375,
+      "max_confidence_error": 2.2649765014648438e-06
+    },
+    "onnx_parity_pass": true,
+    "path": "artifacts\\phase2c\\run_20261210_120217_utc\\exports\\640\\best.onnx"
+  },
+  "rule": "Lowest measured raw-compensated pipeline latency among candidates within 0.02 validation F1 and mAP50-95 of 640 PyTorch. No local labels or held-out test results used.",
+  "status": "EXTERNAL_VALIDATION_SELECTION_NOT_LOCAL_TRACKING_READINESS",
+  "all_candidates": [
+    {
+      "backend": "torch",
+      "imgsz": 640,
+      "confidence": 0.25,
+      "nms_iou": 0.6,
+      "metrics_iou50_fixed_confidence": {
+        "tp": 1143,
+        "fp": 1121,
+        "fn": 2084,
+        "merged_detections": 182,
+        "duplicate_detections": 34,
+        "ignored_predictions": 0,
+        "ground_truth": 3227,
+        "frames": 267,
+        "precision": 0.5048586572438163,
+        "recall": 0.35419894638983573,
+        "f1": 0.4163176106355855,
+        "mean_matched_iou": 0.7961019996682954,
+        "recall_by_appearance": {
+          "parcel": {
+            "matched": 1143,
+            "total": 3227,
+            "recall": 0.35419894638983573
+          }
+        }
+      },
+      "average_precision": {
+        "map50": 0.3701692734958518,
+        "map50_95": 0.1941369349031743,
+        "ultralytics_internal_precision_max_f1": 0.5825544524316364,
+        "ultralytics_internal_recall_max_f1": 0.3259993802293151,
+        "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+      },
+      "timing": {
+        "preprocess_ms": {
+          "mean": 11.38395267383506,
+          "median": 11.445999960415065,
+          "p95": 16.535205027321346
+        },
+        "forward_ms": {
+          "mean": 316.9865153240971,
+          "median": 322.6688500144519,
+          "p95": 418.46903995028686
+        },
+        "postprocess_ms": {
+          "mean": 0.5694340084058543,
+          "median": 0.5644499906338751,
+          "p95": 0.8229399798437953
+        },
+        "detection_ms": {
+          "mean": 328.93990200633806,
+          "median": 335.10290004778653,
+          "p95": 431.8839400133583
+        },
+        "detection_fps": 3.0400690031844535
+      },
+      "timed_images": 150,
+      "warmup": 5,
+      "repeats": 3,
+      "timed_algorithm_threads": 1,
+      "model_bytes": 6245546,
+      "onnx_count_disagreements_vs_torch": null,
+      "onnx_parity": null,
+      "onnx_parity_pass": true,
+      "path": "artifacts\\phase2c\\run_20261210_120217_utc\\weights\\best.pt"
+    },
+    {
+      "backend": "onnx",
+      "imgsz": 640,
+      "confidence": 0.25,
+      "nms_iou": 0.6,
+      "metrics_iou50_fixed_confidence": {
+        "tp": 1143,
+        "fp": 1121,
+        "fn": 2084,
+        "merged_detections": 182,
+        "duplicate_detections": 34,
+        "ignored_predictions": 0,
+        "ground_truth": 3227,
+        "frames": 267,
+        "precision": 0.5048586572438163,
+        "recall": 0.35419894638983573,
+        "f1": 0.4163176106355855,
+        "mean_matched_iou": 0.7961019897142224,
+        "recall_by_appearance": {
+          "parcel": {
+            "matched": 1143,
+            "total": 3227,
+            "recall": 0.35419894638983573
+          }
+        }
+      },
+      "average_precision": {
+        "map50": 0.370169219128226,
+        "map50_95": 0.1941363228248346,
+        "ultralytics_internal_precision_max_f1": 0.5825548922660476,
+        "ultralytics_internal_recall_max_f1": 0.3259993802293151,
+        "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+      },
+      "timing": {
+        "preprocess_ms": {
+          "mean": 23.256266668904573,
+          "median": 12.395650031976402,
+          "p95": 57.163620006758556
+        },
+        "forward_ms": {
+          "mean": 403.35158200313646,
+          "median": 259.642300021369,
+          "p95": 1233.2589899888255
+        },
+        "postprocess_ms": {
+          "mean": 1.387018661480397,
+          "median": 0.6724000559188426,
+          "p95": 2.140249928925178
+        },
+        "detection_ms": {
+          "mean": 427.9948673335214,
+          "median": 273.44265003921464,
+          "p95": 1336.1926200217558
+        },
+        "detection_fps": 2.3364766176523677
+      },
+      "timed_images": 150,
+      "warmup": 5,
+      "repeats": 3,
+      "timed_algorithm_threads": 1,
+      "model_bytes": 12238385,
+      "onnx_count_disagreements_vs_torch": 0,
+      "onnx_parity": {
+        "unmatched_boxes": 0,
+        "torch_boxes": 2264,
+        "max_coordinate_error_px": 0.00140380859375,
+        "max_confidence_error": 2.2649765014648438e-06
+      },
+      "onnx_parity_pass": true,
+      "path": "artifacts\\phase2c\\run_20261210_120217_utc\\exports\\640\\best.onnx"
+    },
+    {
+      "backend": "torch",
+      "imgsz": 512,
+      "confidence": 0.25,
+      "nms_iou": 0.6,
+      "metrics_iou50_fixed_confidence": {
+        "tp": 955,
+        "fp": 731,
+        "fn": 2272,
+        "merged_detections": 119,
+        "duplicate_detections": 31,
+        "ignored_predictions": 0,
+        "ground_truth": 3227,
+        "frames": 267,
+        "precision": 0.566429418742586,
+        "recall": 0.2959405020142547,
+        "f1": 0.3887645023407287,
+        "mean_matched_iou": 0.7926920240082727,
+        "recall_by_appearance": {
+          "parcel": {
+            "matched": 955,
+            "total": 3227,
+            "recall": 0.2959405020142547
+          }
+        }
+      },
+      "average_precision": {
+        "map50": 0.34340326221519496,
+        "map50_95": 0.1777418717763318,
+        "ultralytics_internal_precision_max_f1": 0.5441465076004622,
+        "ultralytics_internal_recall_max_f1": 0.30740625968391694,
+        "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+      },
+      "timing": {
+        "preprocess_ms": {
+          "mean": 13.140212668416401,
+          "median": 10.696050012484193,
+          "p95": 18.542035005521022
+        },
+        "forward_ms": {
+          "mean": 358.11671199432266,
+          "median": 297.042699996382,
+          "p95": 709.7069399780585
+        },
+        "postprocess_ms": {
+          "mean": 0.8266026674148937,
+          "median": 0.5871500470675528,
+          "p95": 1.7518800392281226
+        },
+        "detection_ms": {
+          "mean": 372.0835273301539,
+          "median": 310.15990005107597,
+          "p95": 752.3162500292527
+        },
+        "detection_fps": 2.687568587557193
+      },
+      "timed_images": 150,
+      "warmup": 5,
+      "repeats": 3,
+      "timed_algorithm_threads": 1,
+      "model_bytes": 6245546,
+      "onnx_count_disagreements_vs_torch": null,
+      "onnx_parity": null,
+      "onnx_parity_pass": true,
+      "path": "artifacts\\phase2c\\run_20261210_120217_utc\\weights\\best.pt"
+    },
+    {
+      "backend": "onnx",
+      "imgsz": 512,
+      "confidence": 0.25,
+      "nms_iou": 0.6,
+      "metrics_iou50_fixed_confidence": {
+        "tp": 955,
+        "fp": 731,
+        "fn": 2272,
+        "merged_detections": 119,
+        "duplicate_detections": 31,
+        "ignored_predictions": 0,
+        "ground_truth": 3227,
+        "frames": 267,
+        "precision": 0.566429418742586,
+        "recall": 0.2959405020142547,
+        "f1": 0.3887645023407287,
+        "mean_matched_iou": 0.792692015867013,
+        "recall_by_appearance": {
+          "parcel": {
+            "matched": 955,
+            "total": 3227,
+            "recall": 0.2959405020142547
+          }
+        }
+      },
+      "average_precision": {
+        "map50": 0.3434032230537136,
+        "map50_95": 0.17774186795494537,
+        "ultralytics_internal_precision_max_f1": 0.5441472218988622,
+        "ultralytics_internal_recall_max_f1": 0.30740625968391694,
+        "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+      },
+      "timing": {
+        "preprocess_ms": {
+          "mean": 8.3724580029957,
+          "median": 8.005700015928596,
+          "p95": 10.995915025705466
+        },
+        "forward_ms": {
+          "mean": 160.60459733475,
+          "median": 157.13875001529232,
+          "p95": 183.05210001417424
+        },
+        "postprocess_ms": {
+          "mean": 0.6727220001630485,
+          "median": 0.5528000183403492,
+          "p95": 1.07532501569949
+        },
+        "detection_ms": {
+          "mean": 169.64977733790874,
+          "median": 165.78170005232096,
+          "p95": 196.86739500612018
+        },
+        "detection_fps": 5.8944963895130735
+      },
+      "timed_images": 150,
+      "warmup": 5,
+      "repeats": 3,
+      "timed_algorithm_threads": 1,
+      "model_bytes": 12177905,
+      "onnx_count_disagreements_vs_torch": 0,
+      "onnx_parity": {
+        "unmatched_boxes": 0,
+        "torch_boxes": 1686,
+        "max_coordinate_error_px": 0.0003662109375,
+        "max_confidence_error": 3.2186508178710938e-06
+      },
+      "onnx_parity_pass": true,
+      "path": "artifacts\\phase2c\\run_20261210_120217_utc\\exports\\512\\best.onnx"
+    },
+    {
+      "backend": "torch",
+      "imgsz": 416,
+      "confidence": 0.25,
+      "nms_iou": 0.6,
+      "metrics_iou50_fixed_confidence": {
+        "tp": 841,
+        "fp": 503,
+        "fn": 2386,
+        "merged_detections": 138,
+        "duplicate_detections": 8,
+        "ignored_predictions": 0,
+        "ground_truth": 3227,
+        "frames": 267,
+        "precision": 0.6257440476190477,
+        "recall": 0.26061357297799814,
+        "f1": 0.3679719973747539,
+        "mean_matched_iou": 0.776274869260064,
+        "recall_by_appearance": {
+          "parcel": {
+            "matched": 841,
+            "total": 3227,
+            "recall": 0.26061357297799814
+          }
+        }
+      },
+      "average_precision": {
+        "map50": 0.3048664065314465,
+        "map50_95": 0.15239622751577994,
+        "ultralytics_internal_precision_max_f1": 0.5472791074075037,
+        "ultralytics_internal_recall_max_f1": 0.28633405639913234,
+        "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+      },
+      "timing": {
+        "preprocess_ms": {
+          "mean": 6.861212665680796,
+          "median": 5.4921500268392265,
+          "p95": 8.619034959701816
+        },
+        "forward_ms": {
+          "mean": 155.28570866367468,
+          "median": 137.7439500647597,
+          "p95": 231.79452999029303
+        },
+        "postprocess_ms": {
+          "mean": 0.5745613349912068,
+          "median": 0.48970000352710485,
+          "p95": 0.9666400146670634
+        },
+        "detection_ms": {
+          "mean": 162.7214826643467,
+          "median": 143.83509999606758,
+          "p95": 247.38544998108407
+        },
+        "detection_fps": 6.145470061029049
+      },
+      "timed_images": 150,
+      "warmup": 5,
+      "repeats": 3,
+      "timed_algorithm_threads": 1,
+      "model_bytes": 6245546,
+      "onnx_count_disagreements_vs_torch": null,
+      "onnx_parity": null,
+      "onnx_parity_pass": true,
+      "path": "artifacts\\phase2c\\run_20261210_120217_utc\\weights\\best.pt"
+    },
+    {
+      "backend": "onnx",
+      "imgsz": 416,
+      "confidence": 0.25,
+      "nms_iou": 0.6,
+      "metrics_iou50_fixed_confidence": {
+        "tp": 841,
+        "fp": 503,
+        "fn": 2386,
+        "merged_detections": 138,
+        "duplicate_detections": 8,
+        "ignored_predictions": 0,
+        "ground_truth": 3227,
+        "frames": 267,
+        "precision": 0.6257440476190477,
+        "recall": 0.26061357297799814,
+        "f1": 0.3679719973747539,
+        "mean_matched_iou": 0.776274875256617,
+        "recall_by_appearance": {
+          "parcel": {
+            "matched": 841,
+            "total": 3227,
+            "recall": 0.26061357297799814
+          }
+        }
+      },
+      "average_precision": {
+        "map50": 0.30486638603549254,
+        "map50_95": 0.15239617325645388,
+        "ultralytics_internal_precision_max_f1": 0.5472795129332598,
+        "ultralytics_internal_recall_max_f1": 0.28633405639913234,
+        "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+      },
+      "timing": {
+        "preprocess_ms": {
+          "mean": 8.097544660170874,
+          "median": 5.808349989820272,
+          "p95": 17.17762998887337
+        },
+        "forward_ms": {
+          "mean": 162.59807800486064,
+          "median": 107.14400000870228,
+          "p95": 332.4921749765041
+        },
+        "postprocess_ms": {
+          "mean": 1.0568646636481087,
+          "median": 0.5219000158831477,
+          "p95": 2.465389965800563
+        },
+        "detection_ms": {
+          "mean": 171.75248732867962,
+          "median": 113.0799000384286,
+          "p95": 365.11413003900054
+        },
+        "detection_fps": 5.82233198222229
+      },
+      "timed_images": 150,
+      "warmup": 5,
+      "repeats": 3,
+      "timed_algorithm_threads": 1,
+      "model_bytes": 12141361,
+      "onnx_count_disagreements_vs_torch": 0,
+      "onnx_parity": {
+        "unmatched_boxes": 0,
+        "torch_boxes": 1344,
+        "max_coordinate_error_px": 0.0003662109375,
+        "max_confidence_error": 1.5497207641601562e-06
+      },
+      "onnx_parity_pass": true,
+      "path": "artifacts\\phase2c\\run_20261210_120217_utc\\exports\\416\\best.onnx"
+    }
+  ],
+  "pipeline_latency_selection": true
+}

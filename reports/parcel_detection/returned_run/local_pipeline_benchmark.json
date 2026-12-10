@@ -1,0 +1,320 @@
+{
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpus": 4,
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "ultralytics": "8.3.253",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.23.2",
+      "numpy": "2.5.4",
+      "opencv-python": "4.14.0.94",
+      "imageio-ffmpeg": "0.6.0"
+    },
+    "benchmark_device": "CPU, actual host; not an edge-device measurement",
+    "algorithm_threads": 1
+  },
+  "results": [
+    {
+      "backend": "torch",
+      "imgsz": 640,
+      "mode": "raw_compensated",
+      "timed_frames": 90,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 39.28435777132917,
+          "median": 34.09844997804612,
+          "p95": 62.344134971499436
+        },
+        "warp_ms": {
+          "mean": 0.0013822249861227141,
+          "median": 0.00100000761449337,
+          "p95": 0.004094978794455526
+        },
+        "preprocess_ms": {
+          "mean": 19.292753333381068,
+          "median": 17.023099935613573,
+          "p95": 33.17686002119442
+        },
+        "forward_ms": {
+          "mean": 491.14610333668276,
+          "median": 450.9611999965273,
+          "p95": 787.3410450061782
+        },
+        "postprocess_ms": {
+          "mean": 0.7906922165097462,
+          "median": 0.5525000160560012,
+          "p95": 1.7337349476292727
+        },
+        "detection_ms": {
+          "mean": 511.2295488865736,
+          "median": 470.5633000121452,
+          "p95": 814.7497199417556
+        },
+        "pipeline_ms": {
+          "mean": 552.4937088795317,
+          "median": 508.1470999866724,
+          "p95": 860.3109799907542
+        },
+        "detection_fps": 1.9560684670476076,
+        "pipeline_fps": 1.8099753606751832,
+        "decode_plus_pipeline_ms_mean": 558.0066377710965,
+        "decode_plus_pipeline_fps": 1.7920933772300687
+      },
+      "repeats": 1,
+      "warmup_frames": 10,
+      "note": "Sequential 100-frame pipeline cost sample. No overlay/encoding. Accuracy/resolution choices use external validation only."
+    },
+    {
+      "backend": "onnx",
+      "imgsz": 640,
+      "mode": "raw_compensated",
+      "timed_frames": 90,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 41.746616668792235,
+          "median": 35.87335004704073,
+          "p95": 72.05548499478026
+        },
+        "warp_ms": {
+          "mean": 0.0017055543139576912,
+          "median": 0.001100008375942707,
+          "p95": 0.004994974005967376
+        },
+        "preprocess_ms": {
+          "mean": 18.18051221780479,
+          "median": 15.25009999750182,
+          "p95": 28.60119500546716
+        },
+        "forward_ms": {
+          "mean": 390.95238112689304,
+          "median": 343.68320007342845,
+          "p95": 623.571329988772
+        },
+        "postprocess_ms": {
+          "mean": 1.1423522114960685,
+          "median": 0.6155000301077962,
+          "p95": 3.3847349695861313
+        },
+        "detection_ms": {
+          "mean": 410.2752455561939,
+          "median": 363.3661500643939,
+          "p95": 652.746579964878
+        },
+        "pipeline_ms": {
+          "mean": 453.95182999911617,
+          "median": 400.44510003644973,
+          "p95": 716.5104649786371
+        },
+        "detection_fps": 2.4373880969697295,
+        "pipeline_fps": 2.202876899960833,
+        "decode_plus_pipeline_ms_mean": 460.51886555117864,
+        "decode_plus_pipeline_fps": 2.171463700630669
+      },
+      "repeats": 1,
+      "warmup_frames": 10,
+      "note": "Sequential 100-frame pipeline cost sample. No overlay/encoding. Accuracy/resolution choices use external validation only."
+    },
+    {
+      "backend": "torch",
+      "imgsz": 512,
+      "mode": "raw_compensated",
+      "timed_frames": 90,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 47.23184221786343,
+          "median": 37.99465001793578,
+          "p95": 96.94217498763463
+        },
+        "warp_ms": {
+          "mean": 0.002128888283752733,
+          "median": 0.00100000761449337,
+          "p95": 0.002855021739378571
+        },
+        "preprocess_ms": {
+          "mean": 23.160295560956,
+          "median": 10.524849989451468,
+          "p95": 37.0651550590992
+        },
+        "forward_ms": {
+          "mean": 398.21977111666155,
+          "median": 352.3294000187889,
+          "p95": 748.6829750065225
+        },
+        "postprocess_ms": {
+          "mean": 1.0485788923688233,
+          "median": 0.6068999646231532,
+          "p95": 2.612740028416737
+        },
+        "detection_ms": {
+          "mean": 422.4286455699864,
+          "median": 368.16574999829754,
+          "p95": 826.8744700530077
+        },
+        "pipeline_ms": {
+          "mean": 471.5306944407833,
+          "median": 415.8879999886267,
+          "p95": 895.400324993534
+        },
+        "detection_fps": 2.367263703555643,
+        "pipeline_fps": 2.1207527140644795,
+        "decode_plus_pipeline_ms_mean": 480.1997222083931,
+        "decode_plus_pipeline_fps": 2.08246684400627
+      },
+      "repeats": 1,
+      "warmup_frames": 10,
+      "note": "Sequential 100-frame pipeline cost sample. No overlay/encoding. Accuracy/resolution choices use external validation only."
+    },
+    {
+      "backend": "onnx",
+      "imgsz": 512,
+      "mode": "raw_compensated",
+      "timed_frames": 90,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 40.948695556208904,
+          "median": 36.25060000922531,
+          "p95": 64.854060014477
+        },
+        "warp_ms": {
+          "mean": 0.0010711076255473825,
+          "median": 0.0009499490261077881,
+          "p95": 0.001600012183189392
+        },
+        "preprocess_ms": {
+          "mean": 11.636296667469045,
+          "median": 10.290899954270571,
+          "p95": 17.762814968591556
+        },
+        "forward_ms": {
+          "mean": 240.2006100087116,
+          "median": 215.3423000127077,
+          "p95": 335.5308750178665
+        },
+        "postprocess_ms": {
+          "mean": 0.930776660485814,
+          "median": 0.5162000306881964,
+          "p95": 2.8639200143516055
+        },
+        "detection_ms": {
+          "mean": 252.76768333666647,
+          "median": 227.54399996483698,
+          "p95": 347.1681500552222
+        },
+        "pipeline_ms": {
+          "mean": 295.12448999642703,
+          "median": 265.1981500093825,
+          "p95": 435.3341599809936
+        },
+        "detection_fps": 3.9562019432210387,
+        "pipeline_fps": 3.3884006034609553,
+        "decode_plus_pipeline_ms_mean": 300.8333222242072,
+        "decode_plus_pipeline_fps": 3.324099845743527
+      },
+      "repeats": 1,
+      "warmup_frames": 10,
+      "note": "Sequential 100-frame pipeline cost sample. No overlay/encoding. Accuracy/resolution choices use external validation only."
+    },
+    {
+      "backend": "torch",
+      "imgsz": 416,
+      "mode": "raw_compensated",
+      "timed_frames": 90,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 30.733498893419487,
+          "median": 28.804500063415617,
+          "p95": 40.225699986331165
+        },
+        "warp_ms": {
+          "mean": 0.0009377797444661459,
+          "median": 0.000900006853044033,
+          "p95": 0.0012550095561891792
+        },
+        "preprocess_ms": {
+          "mean": 5.502174451895472,
+          "median": 4.689649969805032,
+          "p95": 8.545974997105075
+        },
+        "forward_ms": {
+          "mean": 167.2168211093069,
+          "median": 146.05934993596748,
+          "p95": 276.5684550569858
+        },
+        "postprocess_ms": {
+          "mean": 0.5863344387358261,
+          "median": 0.45469996985048056,
+          "p95": 0.8603950322140008
+        },
+        "detection_ms": {
+          "mean": 173.30532999993818,
+          "median": 151.7802500165999,
+          "p95": 284.86421995912673
+        },
+        "pipeline_ms": {
+          "mean": 205.71533778630612,
+          "median": 181.71575001906604,
+          "p95": 334.1299100429751
+        },
+        "detection_fps": 5.770162983448673,
+        "pipeline_fps": 4.861086250354285,
+        "decode_plus_pipeline_ms_mean": 209.9524022338705,
+        "decode_plus_pipeline_fps": 4.762984321018049
+      },
+      "repeats": 1,
+      "warmup_frames": 10,
+      "note": "Sequential 100-frame pipeline cost sample. No overlay/encoding. Accuracy/resolution choices use external validation only."
+    },
+    {
+      "backend": "onnx",
+      "imgsz": 416,
+      "mode": "raw_compensated",
+      "timed_frames": 90,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 36.12817999156606,
+          "median": 32.43315004510805,
+          "p95": 56.426174967782565
+        },
+        "warp_ms": {
+          "mean": 0.0009444464618961016,
+          "median": 0.000900006853044033,
+          "p95": 0.001200009137392044
+        },
+        "preprocess_ms": {
+          "mean": 6.912297780056381,
+          "median": 5.638050031848252,
+          "p95": 14.670629956526682
+        },
+        "forward_ms": {
+          "mean": 126.63639999745,
+          "median": 114.57539995899424,
+          "p95": 199.73304999875836
+        },
+        "postprocess_ms": {
+          "mean": 0.7736822266856002,
+          "median": 0.4919499042443931,
+          "p95": 1.4511450601276006
+        },
+        "detection_ms": {
+          "mean": 134.32238000419198,
+          "median": 121.8888500588946,
+          "p95": 207.40864002727903
+        },
+        "pipeline_ms": {
+          "mean": 171.44462443991668,
+          "median": 159.84699997352436,
+          "p95": 250.9174900013022
+        },
+        "detection_fps": 7.4447757698217645,
+        "pipeline_fps": 5.832787136177917,
+        "decode_plus_pipeline_ms_mean": 176.86998665772586,
+        "decode_plus_pipeline_fps": 5.653870500568158
+      },
+      "repeats": 1,
+      "warmup_frames": 10,
+      "note": "Sequential 100-frame pipeline cost sample. No overlay/encoding. Accuracy/resolution choices use external validation only."
+    }
+  ]
+}

@@ -1,9 +1,14 @@
 # Python environment and caches
 .venv/
+.venv-*/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
 
 # Local secrets; keep example configuration
 .env
@@ -11,20 +16,63 @@ __pycache__/
 !.env.example
 
 # Original footage
-/data/*.mp4
-/data/*.avi
-/data/*.mov
-/data/*.mkv
+/data/**/*.mp4
+/data/**/*.avi
+/data/**/*.mov
+/data/**/*.mkv
+/data/**/*.webm
 
 # Extracted annotation images; retain annotation JSON
-/data/annotations/phase2/*.jpg
+/data/annotations/conveyor/*.jpg
 
 # Generated report images, videos, and background templates
 /reports/**/*.jpg
 /reports/**/*.png
 /reports/**/*.mp4
 /reports/**/*.npz
+/reports/**/*.log
 
 # Operating-system files
 .DS_Store
 Thumbs.db
+
+# Parcel detector training datasets, model artifacts and training runs
+/data/external/
+/data/parcel_dataset/
+/runs/
+/artifacts/
+/reports/parcel_detection/**/*.pdf
+/reports/parcel_detection/**/official_validation/*/predictions.json
+
+# Generated application results; keep the curated short review
+/output/*
+!/output/REVIEW.md
+/output_run.log
+
+# Local backups and machine-specific/generated experiment details
+/reports/archive/
+/reports/parcel_detection/**/data_local.yaml
+/reports/parcel_detection/**/pip_freeze.txt
+/reports/parcel_detection/**/*_predictions.json
+/reports/parcel_detection/dataset/manifest.json
+/reports/parcel_detection/dataset/preview_manifest.json
+
+# Model binaries and transfer/install archives, wherever saved locally
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.whl
+
+# Local editor settings
+.vscode/
+.idea/
+*.code-workspace
+desktop.ini

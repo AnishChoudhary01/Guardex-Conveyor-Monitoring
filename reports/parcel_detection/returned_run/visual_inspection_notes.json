@@ -1,0 +1,46 @@
+{
+  "weights_sha256": "826e89a8e275f08a83185db5d874e728c5c2570e8263107f38d18bce7aadad49",
+  "scope": "Qualitative assistant inspection of saved native-frame previews. These observations are examples, not independent human annotation verification or subgroup ground truth; aggregate scores use the complete declared legacy subset.",
+  "observations": [
+    {
+      "mode": "raw_compensated",
+      "frame": 60,
+      "observation": "The central printed carton is detected, while clearly visible blue and black wrapped parcels have no whole-parcel boxes."
+    },
+    {
+      "mode": "raw_compensated",
+      "frame": 180,
+      "observation": "No boxes are drawn despite a visible carton and several wrapped parcels, including adjacent/touching black packages. The native-frame diagnostic finds three off-belt proposals, all removed by ROI gating; no conveyor parcel is recovered before that filter."
+    },
+    {
+      "mode": "raw_compensated",
+      "frame": 300,
+      "observation": "A prediction covers only a white face/label area of a black parcel; a narrow prediction covers part of the large white parcel at the right edge. The central carton prediction extends upward into the background."
+    },
+    {
+      "mode": "raw_compensated",
+      "frame": 480,
+      "observation": "Several predictions fragment parcels into faces or subregions, and a large carton prediction includes background above the carton. Such repeated partial boxes can be ordinary false positives without satisfying the preserved IoU-based duplicate flag."
+    },
+    {
+      "mode": "stabilized",
+      "frame": 60,
+      "observation": "No boxes are drawn, including on the central carton detected in the raw view. Crop, padding and interpolation differ as well as camera compensation."
+    },
+    {
+      "mode": "stabilized",
+      "frame": 180,
+      "observation": "Narrow predictions cover light-colored side faces of adjacent wrapped parcels rather than their complete visible bodies; repeated partial face boxes are present."
+    },
+    {
+      "mode": "stabilized",
+      "frame": 300,
+      "observation": "The central carton box is tighter than in the raw view, but a black parcel still receives only a partial face prediction and the large right-edge white parcel is missed."
+    },
+    {
+      "mode": "stabilized",
+      "frame": 480,
+      "observation": "Fragmented face predictions remain on the large white and brown cartons, with an additional partial prediction inside the right-hand white parcel box. Cropping does not resolve reliable whole-instance localization."
+    }
+  ]
+}

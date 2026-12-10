@@ -1,4 +1,4 @@
-"""Phase 1 only: inspect video metadata and save representative frames."""
+"""Video inspection only: inspect video metadata and save representative frames."""
 import argparse
 import json
 from pathlib import Path
@@ -10,7 +10,7 @@ import numpy as np
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--input', type=Path, default=Path('data/input.mp4'))
-    parser.add_argument('--output', type=Path, default=Path('reports/phase1'))
+    parser.add_argument('--output', type=Path, default=Path('reports/video_inspection'))
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     cap = cv2.VideoCapture(str(args.input))

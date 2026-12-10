@@ -1,0 +1,598 @@
+{
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpus": 4,
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "ultralytics": "8.3.253",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.23.2",
+      "numpy": "2.5.4",
+      "opencv-python": "4.14.0.94",
+      "imageio-ffmpeg": "0.6.0"
+    },
+    "benchmark_device": "CPU, actual host; not an edge-device measurement",
+    "algorithm_threads": 1
+  },
+  "results": [
+    {
+      "mode": "raw_compensated",
+      "configuration": {
+        "backend": "onnx",
+        "imgsz": 640,
+        "confidence": 0.25,
+        "nms_iou": 0.6,
+        "metrics_iou50_fixed_confidence": {
+          "tp": 1143,
+          "fp": 1121,
+          "fn": 2084,
+          "merged_detections": 182,
+          "duplicate_detections": 34,
+          "ignored_predictions": 0,
+          "ground_truth": 3227,
+          "frames": 267,
+          "precision": 0.5048586572438163,
+          "recall": 0.35419894638983573,
+          "f1": 0.4163176106355855,
+          "mean_matched_iou": 0.7961019897142224,
+          "recall_by_appearance": {
+            "parcel": {
+              "matched": 1143,
+              "total": 3227,
+              "recall": 0.35419894638983573
+            }
+          }
+        },
+        "average_precision": {
+          "map50": 0.370169219128226,
+          "map50_95": 0.1941363228248346,
+          "ultralytics_internal_precision_max_f1": 0.5825548922660476,
+          "ultralytics_internal_recall_max_f1": 0.3259993802293151,
+          "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+        },
+        "timing": {
+          "preprocess_ms": {
+            "mean": 23.256266668904573,
+            "median": 12.395650031976402,
+            "p95": 57.163620006758556
+          },
+          "forward_ms": {
+            "mean": 403.35158200313646,
+            "median": 259.642300021369,
+            "p95": 1233.2589899888255
+          },
+          "postprocess_ms": {
+            "mean": 1.387018661480397,
+            "median": 0.6724000559188426,
+            "p95": 2.140249928925178
+          },
+          "detection_ms": {
+            "mean": 427.9948673335214,
+            "median": 273.44265003921464,
+            "p95": 1336.1926200217558
+          },
+          "detection_fps": 2.3364766176523677
+        },
+        "timed_images": 150,
+        "warmup": 5,
+        "repeats": 3,
+        "timed_algorithm_threads": 1,
+        "model_bytes": 12238385,
+        "onnx_count_disagreements_vs_torch": 0,
+        "onnx_parity": {
+          "unmatched_boxes": 0,
+          "torch_boxes": 2264,
+          "max_coordinate_error_px": 0.00140380859375,
+          "max_confidence_error": 2.2649765014648438e-06
+        },
+        "onnx_parity_pass": true,
+        "path": "artifacts\\phase2c\\run_20261210_120217_utc\\exports\\640\\best.onnx"
+      },
+      "label_verification": {
+        "status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+        "verified_frames": [],
+        "source_annotations_sha256": "4913380af9b2650ed614ac18c3ecfd6e5c9a66924b773a3753b2cb94f843b987",
+        "total_frames": 40,
+        "legacy_exposed_recording": true,
+        "note": "No reviewer-signed complete frame is assumed verified. Partial review does not turn the aggregate into ground truth."
+      },
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 4,
+            "fp": 6,
+            "fn": 73,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.4,
+            "recall": 0.05194805194805195,
+            "f1": 0.09195402298850575,
+            "mean_matched_iou": 0.8601588421684448,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 39,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 25,
+                "recall": 0.0
+              },
+              "carton": {
+                "matched": 4,
+                "total": 13,
+                "recall": 0.3076923076923077
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 16,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.4,
+            "recall": 0.1111111111111111,
+            "f1": 0.17391304347826086,
+            "mean_matched_iou": 0.8186250962087904,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 2,
+                "total": 6,
+                "recall": 0.3333333333333333
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 32,
+            "fp": 52,
+            "fn": 108,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.38095238095238093,
+            "recall": 0.22857142857142856,
+            "f1": 0.2857142857142857,
+            "mean_matched_iou": 0.8067417006440106,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 23,
+                "total": 47,
+                "recall": 0.48936170212765956
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 44,
+                "recall": 0.0
+              },
+              "white_carton": {
+                "matched": 8,
+                "total": 33,
+                "recall": 0.24242424242424243
+              },
+              "mixed_wrapping": {
+                "matched": 1,
+                "total": 8,
+                "recall": 0.125
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "source_fps": 29.97002997002997,
+      "frames": 607,
+      "frames_decoded_from_output": 607,
+      "invalid_camera_fits": 0,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 55.83704395193505,
+          "median": 44.41269999369979,
+          "p95": 115.9936199430376
+        },
+        "warp_ms": {
+          "mean": 0.001060647304523641,
+          "median": 0.000900006853044033,
+          "p95": 0.001500011421740055
+        },
+        "preprocess_ms": {
+          "mean": 22.423440032222924,
+          "median": 14.739700010977685,
+          "p95": 45.646599947940544
+        },
+        "forward_ms": {
+          "mean": 431.96274974546833,
+          "median": 300.2695000031963,
+          "p95": 967.5868200487448
+        },
+        "postprocess_ms": {
+          "mean": 1.1739080069345476,
+          "median": 0.6044000620022416,
+          "p95": 3.135749953798924
+        },
+        "detection_ms": {
+          "mean": 455.5600977846258,
+          "median": 316.770099918358,
+          "p95": 999.7623599600039
+        },
+        "pipeline_ms": {
+          "mean": 513.4975538324102,
+          "median": 362.3460999224335,
+          "p95": 1073.2199799735085
+        },
+        "decode_plus_pipeline_ms": {
+          "mean": 519.7150253837934,
+          "median": 367.30899987742305,
+          "p95": 1093.5551599483
+        },
+        "detection_fps": 2.195100064432702,
+        "pipeline_fps": 1.9474289459348997,
+        "decode_plus_pipeline_fps": 1.9241314011684212
+      },
+      "export_wall_seconds": 323.2203900999157,
+      "export_fps": 1.8779755813436176,
+      "video": "reports\\phase2c\\returned_run\\local\\raw_compensated_detection.mp4",
+      "browser_video": "reports\\phase2c\\returned_run\\local\\raw_compensated_detection_h264.mp4",
+      "browser_transcode_seconds": 12.917676299926825,
+      "test_status": "Previously exposed legacy local benchmark, not an unseen test",
+      "local_fine_tuning_executed": false
+    },
+    {
+      "mode": "stabilized",
+      "configuration": {
+        "backend": "onnx",
+        "imgsz": 640,
+        "confidence": 0.25,
+        "nms_iou": 0.6,
+        "metrics_iou50_fixed_confidence": {
+          "tp": 1143,
+          "fp": 1121,
+          "fn": 2084,
+          "merged_detections": 182,
+          "duplicate_detections": 34,
+          "ignored_predictions": 0,
+          "ground_truth": 3227,
+          "frames": 267,
+          "precision": 0.5048586572438163,
+          "recall": 0.35419894638983573,
+          "f1": 0.4163176106355855,
+          "mean_matched_iou": 0.7961019897142224,
+          "recall_by_appearance": {
+            "parcel": {
+              "matched": 1143,
+              "total": 3227,
+              "recall": 0.35419894638983573
+            }
+          }
+        },
+        "average_precision": {
+          "map50": 0.370169219128226,
+          "map50_95": 0.1941363228248346,
+          "ultralytics_internal_precision_max_f1": 0.5825548922660476,
+          "ultralytics_internal_recall_max_f1": 0.3259993802293151,
+          "note": "Use separately computed frozen-confidence P/R/F1 for comparison; internal P/R chooses its own confidence on this split."
+        },
+        "timing": {
+          "preprocess_ms": {
+            "mean": 23.256266668904573,
+            "median": 12.395650031976402,
+            "p95": 57.163620006758556
+          },
+          "forward_ms": {
+            "mean": 403.35158200313646,
+            "median": 259.642300021369,
+            "p95": 1233.2589899888255
+          },
+          "postprocess_ms": {
+            "mean": 1.387018661480397,
+            "median": 0.6724000559188426,
+            "p95": 2.140249928925178
+          },
+          "detection_ms": {
+            "mean": 427.9948673335214,
+            "median": 273.44265003921464,
+            "p95": 1336.1926200217558
+          },
+          "detection_fps": 2.3364766176523677
+        },
+        "timed_images": 150,
+        "warmup": 5,
+        "repeats": 3,
+        "timed_algorithm_threads": 1,
+        "model_bytes": 12238385,
+        "onnx_count_disagreements_vs_torch": 0,
+        "onnx_parity": {
+          "unmatched_boxes": 0,
+          "torch_boxes": 2264,
+          "max_coordinate_error_px": 0.00140380859375,
+          "max_confidence_error": 2.2649765014648438e-06
+        },
+        "onnx_parity_pass": true,
+        "path": "artifacts\\phase2c\\run_20261210_120217_utc\\exports\\640\\best.onnx"
+      },
+      "label_verification": {
+        "status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+        "verified_frames": [],
+        "source_annotations_sha256": "4913380af9b2650ed614ac18c3ecfd6e5c9a66924b773a3753b2cb94f843b987",
+        "total_frames": 40,
+        "legacy_exposed_recording": true,
+        "note": "No reviewer-signed complete frame is assumed verified. Partial review does not turn the aggregate into ground truth."
+      },
+      "metrics": {
+        "by_legacy_split": {
+          "tune": {
+            "tp": 4,
+            "fp": 10,
+            "fn": 73,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 77,
+            "frames": 13,
+            "precision": 0.2857142857142857,
+            "recall": 0.05194805194805195,
+            "f1": 0.08791208791208792,
+            "mean_matched_iou": 0.785313740920696,
+            "recall_by_appearance": {
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 39,
+                "recall": 0.0
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 25,
+                "recall": 0.0
+              },
+              "carton": {
+                "matched": 4,
+                "total": 13,
+                "recall": 0.3076923076923077
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "guard": {
+            "tp": 3,
+            "fp": 3,
+            "fn": 15,
+            "merged_detections": 0,
+            "duplicate_detections": 1,
+            "ignored_predictions": 0,
+            "ground_truth": 18,
+            "frames": 3,
+            "precision": 0.5,
+            "recall": 0.16666666666666666,
+            "f1": 0.25,
+            "mean_matched_iou": 0.7258869005356113,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 3,
+                "total": 6,
+                "recall": 0.5
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 3,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 0,
+                "total": 9,
+                "recall": 0.0
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          },
+          "evaluation": {
+            "tp": 39,
+            "fp": 71,
+            "fn": 101,
+            "merged_detections": 0,
+            "duplicate_detections": 0,
+            "ignored_predictions": 0,
+            "ground_truth": 140,
+            "frames": 24,
+            "precision": 0.35454545454545455,
+            "recall": 0.2785714285714286,
+            "f1": 0.312,
+            "mean_matched_iou": 0.7692896655399994,
+            "recall_by_appearance": {
+              "carton": {
+                "matched": 24,
+                "total": 47,
+                "recall": 0.5106382978723404
+              },
+              "blue_wrapping": {
+                "matched": 0,
+                "total": 8,
+                "recall": 0.0
+              },
+              "dark_wrapping": {
+                "matched": 1,
+                "total": 44,
+                "recall": 0.022727272727272728
+              },
+              "white_carton": {
+                "matched": 11,
+                "total": 33,
+                "recall": 0.3333333333333333
+              },
+              "mixed_wrapping": {
+                "matched": 3,
+                "total": 8,
+                "recall": 0.375
+              }
+            },
+            "label_status": "PROVISIONAL_UNVERIFIED_OR_INCOMPLETE",
+            "interpretation": "Legacy exposed local recording; provisional unless independently signed labels are complete."
+          }
+        },
+        "verified_occlusion_and_touching_recall": {
+          "occlusion_level_NONE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MILD": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_MODERATE": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "occlusion_level_HEAVY": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_YES": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          },
+          "touching_NO": {
+            "matched": 0,
+            "instances": 0,
+            "recall": null,
+            "note": "Only complete reviewer-signed frames; unknown attributes excluded."
+          }
+        }
+      },
+      "source_fps": 29.97002997002997,
+      "frames": 607,
+      "frames_decoded_from_output": 607,
+      "invalid_camera_fits": 0,
+      "timing": {
+        "camera_resize_estimation_ms": {
+          "mean": 50.83119045975547,
+          "median": 44.5781999733299,
+          "p95": 92.53940995549783
+        },
+        "warp_ms": {
+          "mean": 4.171145142228985,
+          "median": 2.8708999743685126,
+          "p95": 7.6265000505372855
+        },
+        "preprocess_ms": {
+          "mean": 16.2993034044855,
+          "median": 11.759300017729402,
+          "p95": 31.905270018614807
+        },
+        "forward_ms": {
+          "mean": 370.66517001988916,
+          "median": 311.8673999560997,
+          "p95": 709.3360000522794
+        },
+        "postprocess_ms": {
+          "mean": 1.2314596244735323,
+          "median": 0.6108999950811267,
+          "p95": 2.398140018340199
+        },
+        "detection_ms": {
+          "mean": 388.1959330488482,
+          "median": 326.47510000970215,
+          "p95": 751.4930500066821
+        },
+        "pipeline_ms": {
+          "mean": 445.5325742745201,
+          "median": 377.5205999845639,
+          "p95": 842.6787200151001
+        },
+        "decode_plus_pipeline_ms": {
+          "mean": 451.333394718358,
+          "median": 381.8023999920115,
+          "p95": 868.292549927718
+        },
+        "detection_fps": 2.5760187443132385,
+        "pipeline_fps": 2.2445047965984153,
+        "decode_plus_pipeline_fps": 2.2156570103216535
+      },
+      "export_wall_seconds": 285.2267224000534,
+      "export_fps": 2.12813159612946,
+      "video": "reports\\phase2c\\returned_run\\local\\stabilized_detection.mp4",
+      "browser_video": "reports\\phase2c\\returned_run\\local\\stabilized_detection_h264.mp4",
+      "browser_transcode_seconds": 10.421579899964854,
+      "test_status": "Previously exposed legacy local benchmark, not an unseen test",
+      "local_fine_tuning_executed": false
+    }
+  ]
+}
