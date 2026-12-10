@@ -1,0 +1,162 @@
+[
+  {
+    "frame": 0,
+    "split": "tune"
+  },
+  {
+    "frame": 15,
+    "split": "tune"
+  },
+  {
+    "frame": 30,
+    "split": "tune"
+  },
+  {
+    "frame": 45,
+    "split": "tune"
+  },
+  {
+    "frame": 60,
+    "split": "tune"
+  },
+  {
+    "frame": 75,
+    "split": "tune"
+  },
+  {
+    "frame": 90,
+    "split": "tune"
+  },
+  {
+    "frame": 105,
+    "split": "tune"
+  },
+  {
+    "frame": 120,
+    "split": "tune"
+  },
+  {
+    "frame": 135,
+    "split": "tune"
+  },
+  {
+    "frame": 150,
+    "split": "tune"
+  },
+  {
+    "frame": 165,
+    "split": "tune"
+  },
+  {
+    "frame": 180,
+    "split": "tune"
+  },
+  {
+    "frame": 195,
+    "split": "guard"
+  },
+  {
+    "frame": 210,
+    "split": "guard"
+  },
+  {
+    "frame": 225,
+    "split": "guard"
+  },
+  {
+    "frame": 240,
+    "split": "evaluation"
+  },
+  {
+    "frame": 255,
+    "split": "evaluation"
+  },
+  {
+    "frame": 270,
+    "split": "evaluation"
+  },
+  {
+    "frame": 285,
+    "split": "evaluation"
+  },
+  {
+    "frame": 300,
+    "split": "evaluation"
+  },
+  {
+    "frame": 315,
+    "split": "evaluation"
+  },
+  {
+    "frame": 330,
+    "split": "evaluation"
+  },
+  {
+    "frame": 345,
+    "split": "evaluation"
+  },
+  {
+    "frame": 360,
+    "split": "evaluation"
+  },
+  {
+    "frame": 375,
+    "split": "evaluation"
+  },
+  {
+    "frame": 390,
+    "split": "evaluation"
+  },
+  {
+    "frame": 405,
+    "split": "evaluation"
+  },
+  {
+    "frame": 420,
+    "split": "evaluation"
+  },
+  {
+    "frame": 435,
+    "split": "evaluation"
+  },
+  {
+    "frame": 450,
+    "split": "evaluation"
+  },
+  {
+    "frame": 465,
+    "split": "evaluation"
+  },
+  {
+    "frame": 480,
+    "split": "evaluation"
+  },
+  {
+    "frame": 495,
+    "split": "evaluation"
+  },
+  {
+    "frame": 510,
+    "split": "evaluation"
+  },
+  {
+    "frame": 525,
+    "split": "evaluation"
+  },
+  {
+    "frame": 540,
+    "split": "evaluation"
+  },
+  {
+    "frame": 555,
+    "split": "evaluation"
+  },
+  {
+    "frame": 570,
+    "split": "evaluation"
+  },
+  {
+    "frame": 585,
+    "split": "evaluation"
+  }
+]

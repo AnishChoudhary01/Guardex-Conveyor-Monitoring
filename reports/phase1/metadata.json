@@ -1,0 +1,16 @@
+{
+  "input": "data\\input.mp4",
+  "opencv_version": "4.14.0",
+  "width": 960,
+  "height": 540,
+  "fps_metadata": 29.97002997002997,
+  "frame_count_metadata": 607,
+  "frames_decoded": 607,
+  "duration_seconds_frame_count_over_fps": 20.253566666666668,
+  "last_frame_time_seconds_at_nominal_fps": 20.220200000000002,
+  "whole_frame_gray_mean_range": [
+    104.84319058641975,
+    116.78876350308641
+  ],
+  "note": "Whole-frame brightness varies with scene content; not an illumination measurement."
+}

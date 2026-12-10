@@ -1,0 +1,3265 @@
+{
+  "schema_version": 1,
+  "annotator": "Codex, visually authored from extracted images; not independently human-verified",
+  "coordinate_convention": "native 960x540 xyxy, exclusive right/bottom; visible extent, not amodal; shadows excluded",
+  "policy": "Include moving parcels on belt, including clipped parcels with >=20 native pixels visible width. Heavily occluded rear parcels are explicit ignore regions. Exclude stationary clutter behind belt. Labels entered at half resolution and scaled by 2; boundaries are approximate.",
+  "frames": [
+    {
+      "frame": 0,
+      "split": "tune",
+      "image": "frame_00000.jpg",
+      "image_sha256": "d68cc829127730deac14a3cafef23a842a956d405b86367577fe61d3b2345f47",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            110,
+            184,
+            188
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            40,
+            132,
+            278,
+            222
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            208,
+            106,
+            402,
+            190
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            140,
+            148,
+            336,
+            242
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            350,
+            128,
+            640,
+            322
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            664,
+            202,
+            936,
+            370
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            880,
+            242,
+            960,
+            388
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 15,
+      "split": "tune",
+      "image": "frame_00015.jpg",
+      "image_sha256": "818d015604655add2b6708c5c33809a6e65a518d8745342ec12fdcd3b6abd0d6",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            114,
+            162,
+            188
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            8,
+            136,
+            238,
+            222
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            192,
+            112,
+            388,
+            190
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            110,
+            150,
+            300,
+            240
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            316,
+            130,
+            590,
+            316
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            606,
+            204,
+            874,
+            364
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            806,
+            240,
+            960,
+            388
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 30,
+      "split": "tune",
+      "image": "frame_00030.jpg",
+      "image_sha256": "bc1c48955ac13dcdc4a4a16ecb637245de667a68a25f72208c0366f9a52828cb",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            120,
+            140,
+            190
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            140,
+            216,
+            218
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            176,
+            120,
+            414,
+            190
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            86,
+            146,
+            272,
+            234
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            276,
+            130,
+            536,
+            306
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            552,
+            196,
+            804,
+            348
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            734,
+            224,
+            960,
+            406
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 45,
+      "split": "tune",
+      "image": "frame_00045.jpg",
+      "image_sha256": "79df19b05f67c5ce95675ba67594ab04cde13eafea779c26ebd5517fd1389e90",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            126,
+            118,
+            190
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            144,
+            156,
+            216
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            140,
+            128,
+            348,
+            180
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            26,
+            152,
+            238,
+            232
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            238,
+            136,
+            482,
+            306
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            504,
+            208,
+            748,
+            348
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            670,
+            250,
+            932,
+            398
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            892,
+            322,
+            960,
+            444
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 60,
+      "split": "tune",
+      "image": "frame_00060.jpg",
+      "image_sha256": "c93e7d9db6a1821c2e1af18b7622a8ace6425061abedca0c0ebbd0725ad0409e",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            120,
+            94,
+            182
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            144,
+            124,
+            356,
+            176
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            8,
+            150,
+            210,
+            230
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            208,
+            132,
+            446,
+            292
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            454,
+            192,
+            690,
+            328
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            612,
+            228,
+            862,
+            376
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            812,
+            270,
+            960,
+            442
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 75,
+      "split": "tune",
+      "image": "frame_00075.jpg",
+      "image_sha256": "e5f5355b1db1d99b3e7a3e6dd8063a7ab15a71212259a495e51f02eb263a4202",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            124,
+            74,
+            180
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            134,
+            128,
+            326,
+            172
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            154,
+            178,
+            230
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            180,
+            134,
+            400,
+            288
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            412,
+            196,
+            632,
+            326
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            560,
+            232,
+            802,
+            370
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            744,
+            268,
+            960,
+            436
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 90,
+      "split": "tune",
+      "image": "frame_00090.jpg",
+      "image_sha256": "a3a21f31facaed6f70a3410cbea68bae3ae0bbebd8f3a376c1c1506d0b1f25dc",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            130,
+            46,
+            182
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            120,
+            134,
+            302,
+            176
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            156,
+            154,
+            230
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            154,
+            138,
+            366,
+            268
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            368,
+            192,
+            584,
+            298
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            510,
+            222,
+            744,
+            336
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            672,
+            262,
+            948,
+            418
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 105,
+      "split": "tune",
+      "image": "frame_00105.jpg",
+      "image_sha256": "8b17d87490e280bb2d26180ef7ffef786e1b2a0c013543a9789fc4b5eb95abea",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            156,
+            122,
+            226
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            104,
+            134,
+            286,
+            176
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            126,
+            134,
+            332,
+            260
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            332,
+            188,
+            538,
+            296
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            464,
+            222,
+            690,
+            332
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            610,
+            258,
+            874,
+            414
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            866,
+            256,
+            960,
+            410
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 120,
+      "split": "tune",
+      "image": "frame_00120.jpg",
+      "image_sha256": "77f26f217464d298896d6d23b3a22106ca2848e043d3e3cb91bdfd49c266c435",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            160,
+            96,
+            222
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            96,
+            136,
+            258,
+            176
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            100,
+            122,
+            296,
+            270
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            298,
+            182,
+            502,
+            292
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            420,
+            212,
+            636,
+            324
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            556,
+            238,
+            810,
+            400
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            802,
+            252,
+            960,
+            408
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 135,
+      "split": "tune",
+      "image": "frame_00135.jpg",
+      "image_sha256": "9281df952b227c6c96d66b7fb6875f3bd477deb9637bde6363d58e8ea45ee3f5",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            160,
+            72,
+            222
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            86,
+            140,
+            242,
+            180
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            78,
+            122,
+            266,
+            260
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            264,
+            184,
+            466,
+            286
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            382,
+            214,
+            588,
+            320
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            500,
+            244,
+            740,
+            386
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            730,
+            250,
+            916,
+            410
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 150,
+      "split": "tune",
+      "image": "frame_00150.jpg",
+      "image_sha256": "f9bf2a794589a8cade91c4e752e374572b1c1642685b9de368e0b6e7f9c32330",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            160,
+            52,
+            220
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            76,
+            146,
+            224,
+            186
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            52,
+            130,
+            226,
+            256
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            230,
+            188,
+            422,
+            286
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            340,
+            212,
+            548,
+            318
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            450,
+            246,
+            688,
+            396
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            666,
+            252,
+            850,
+            434
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 165,
+      "split": "tune",
+      "image": "frame_00165.jpg",
+      "image_sha256": "81752bf31572f43f9dcfee5a5824bd17cf380137b0447b9ae332f27f882279eb",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            162,
+            36,
+            216
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            64,
+            148,
+            204,
+            184
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            26,
+            132,
+            194,
+            250
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            196,
+            188,
+            384,
+            280
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            302,
+            216,
+            498,
+            324
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            406,
+            248,
+            632,
+            390
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            608,
+            254,
+            786,
+            424
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 180,
+      "split": "tune",
+      "image": "frame_00180.jpg",
+      "image_sha256": "cfba601514373f4834d0a6ab33d5405e2a6060031f0239aa85b696740956750f",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            52,
+            150,
+            184,
+            186
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            132,
+            164,
+            246
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            168,
+            186,
+            354,
+            278
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            264,
+            220,
+            454,
+            324
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            360,
+            248,
+            576,
+            394
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            552,
+            254,
+            730,
+            440
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 195,
+      "split": "guard",
+      "image": "frame_00195.jpg",
+      "image_sha256": "85b58e45fabdad0cecb2169ddb7a7f860c69dc25f9dab77deb08dac113f63f36",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            48,
+            152,
+            172,
+            188
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            134,
+            138,
+            242
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            140,
+            186,
+            316,
+            274
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            230,
+            220,
+            414,
+            320
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            320,
+            246,
+            524,
+            390
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            500,
+            252,
+            676,
+            418
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            878,
+            248,
+            960,
+            440
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 210,
+      "split": "guard",
+      "image": "frame_00210.jpg",
+      "image_sha256": "3d91562664a842c93156d5970e28da20e3e6f3d92a25b7ea8a6e00ee0f77985b",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            40,
+            156,
+            154,
+            192
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            136,
+            110,
+            238
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            112,
+            188,
+            286,
+            270
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            200,
+            216,
+            374,
+            314
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            280,
+            246,
+            478,
+            384
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            450,
+            252,
+            628,
+            414
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            810,
+            226,
+            960,
+            452
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 225,
+      "split": "guard",
+      "image": "frame_00225.jpg",
+      "image_sha256": "6cfa0d930d303930a3d795f3868d5915d5bcffa3b93d31748fdc7e7f4f9b8f2a",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            32,
+            160,
+            138,
+            194
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            136,
+            86,
+            232
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            84,
+            182,
+            250,
+            256
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            166,
+            206,
+            338,
+            290
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            238,
+            226,
+            428,
+            332
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            402,
+            238,
+            574,
+            370
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            744,
+            204,
+            956,
+            390
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 240,
+      "split": "evaluation",
+      "image": "frame_00240.jpg",
+      "image_sha256": "19a4e3c14d602c92951e6c9f356029fc1af3d1de93261ca80d0cb40bd70b8741",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            24,
+            120,
+            126,
+            160
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            130,
+            60,
+            226
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            58,
+            164,
+            220,
+            242
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            134,
+            174,
+            304,
+            262
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            200,
+            198,
+            386,
+            304
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            352,
+            198,
+            526,
+            314
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            688,
+            198,
+            870,
+            380
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 255,
+      "split": "evaluation",
+      "image": "frame_00255.jpg",
+      "image_sha256": "6401ea106b380bc1e9c5f4eef5264cf11503e163623318b283f997281bb98d81",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            20,
+            122,
+            114,
+            164
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            130,
+            38,
+            222
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            30,
+            166,
+            192,
+            240
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            104,
+            176,
+            270,
+            262
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            162,
+            198,
+            342,
+            300
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            308,
+            198,
+            480,
+            312
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            632,
+            194,
+            800,
+            374
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 270,
+      "split": "evaluation",
+      "image": "frame_00270.jpg",
+      "image_sha256": "b8bb43b4a360a9a93360654569c5109470ea1a442e958a2c1e1c06f709b54e0a",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            12,
+            124,
+            104,
+            164
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            164,
+            162,
+            238
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            80,
+            176,
+            238,
+            258
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            128,
+            198,
+            302,
+            294
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            270,
+            198,
+            440,
+            308
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            582,
+            196,
+            730,
+            360
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            892,
+            200,
+            960,
+            444
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 285,
+      "split": "evaluation",
+      "image": "frame_00285.jpg",
+      "image_sha256": "3e3b2a80fa990ffdf85219e50c7685562e7ac990423d5a8b6197d04c75e0c733",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            6,
+            126,
+            96,
+            166
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            164,
+            134,
+            236
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            48,
+            176,
+            206,
+            254
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            94,
+            196,
+            260,
+            288
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            232,
+            196,
+            398,
+            302
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            540,
+            192,
+            672,
+            352
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            820,
+            192,
+            960,
+            440
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 300,
+      "split": "evaluation",
+      "image": "frame_00300.jpg",
+      "image_sha256": "b66d875c913a5ab676b3772f874a84a5d5ba90d26b65414b2aef165355dad900",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            128,
+            84,
+            168
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            160,
+            110,
+            232
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            24,
+            174,
+            180,
+            252
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            66,
+            190,
+            224,
+            280
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            196,
+            190,
+            364,
+            284
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            492,
+            180,
+            614,
+            336
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            748,
+            182,
+            960,
+            428
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 315,
+      "split": "evaluation",
+      "image": "frame_00315.jpg",
+      "image_sha256": "a9e5d6b1e4fa255e3fdf8bf3683194fe8913ba5ece909445a33d123557f1e272",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            130,
+            76,
+            170
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            160,
+            84,
+            232
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            154,
+            254
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            34,
+            192,
+            190,
+            280
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            164,
+            190,
+            328,
+            280
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            450,
+            176,
+            560,
+            328
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            684,
+            172,
+            960,
+            420
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 330,
+      "split": "evaluation",
+      "image": "frame_00330.jpg",
+      "image_sha256": "0c0136e40737cf8f2f03ec685d3e9e942e40ade13f0403ead0705cb945add8bb",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            130,
+            70,
+            170
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            160,
+            58,
+            232
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            128,
+            254
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            6,
+            192,
+            154,
+            276
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            132,
+            188,
+            298,
+            276
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            408,
+            174,
+            516,
+            320
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            628,
+            162,
+            918,
+            404
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            936,
+            286,
+            960,
+            444
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 345,
+      "split": "evaluation",
+      "image": "frame_00345.jpg",
+      "image_sha256": "624fef35da186aaaa1610f957c1eaf587ef04665415c1b28f659e8bf96ead4b4",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            132,
+            58,
+            172
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            160,
+            34,
+            230
+          ],
+          "appearance": "blue_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            106,
+            252
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            192,
+            128,
+            266
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            102,
+            186,
+            268,
+            270
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            366,
+            172,
+            472,
+            310
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            572,
+            168,
+            848,
+            390
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            854,
+            256,
+            960,
+            448
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 360,
+      "split": "evaluation",
+      "image": "frame_00360.jpg",
+      "image_sha256": "e74c390ac776c6f28ae96488cb721c30324f40c80c6073576d76e2ded800d2c5",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            134,
+            54,
+            174
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            86,
+            250
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            190,
+            102,
+            264
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            76,
+            184,
+            236,
+            266
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            324,
+            174,
+            430,
+            302
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            522,
+            162,
+            788,
+            380
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            780,
+            252,
+            960,
+            448
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 375,
+      "split": "evaluation",
+      "image": "frame_00375.jpg",
+      "image_sha256": "b7c11ac6fb652c0fe03b27378bc3b5c430a7a4c4aa65feef031d4d6784743b89",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            136,
+            46,
+            176
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            64,
+            248
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            190,
+            76,
+            260
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            48,
+            182,
+            210,
+            260
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            286,
+            170,
+            394,
+            292
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            470,
+            158,
+            728,
+            368
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            714,
+            242,
+            960,
+            440
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 390,
+      "split": "evaluation",
+      "image": "frame_00390.jpg",
+      "image_sha256": "86e47ab61b9dc21af2083b19215b9d660ffc844e1b5bc4ab8b2d391f5b3024d1",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            138,
+            40,
+            178
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            46,
+            244
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            190,
+            50,
+            256
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            20,
+            180,
+            182,
+            254
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            244,
+            164,
+            360,
+            286
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            418,
+            154,
+            666,
+            352
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            644,
+            232,
+            942,
+            428
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 405,
+      "split": "evaluation",
+      "image": "frame_00405.jpg",
+      "image_sha256": "6b913cee406043e0ff32b12ca97b97f37fa8273130561b6890a602abbc51547f",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            140,
+            32,
+            180
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            28,
+            240
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            0,
+            180,
+            160,
+            252
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            210,
+            164,
+            322,
+            282
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            378,
+            150,
+            624,
+            346
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            588,
+            230,
+            878,
+            414
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 420,
+      "split": "evaluation",
+      "image": "frame_00420.jpg",
+      "image_sha256": "516792ab9fb955efb36395e2a8412b9c354f6bef7f66008d469ef345897bba40",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            178,
+            134,
+            248
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            178,
+            164,
+            294,
+            278
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            336,
+            150,
+            574,
+            332
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            536,
+            222,
+            816,
+            406
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 435,
+      "split": "evaluation",
+      "image": "frame_00435.jpg",
+      "image_sha256": "01b4099942aaa5b4fd1ef239c19ade875b8b3340d8c8d8da75bd8ed24edefa21",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            178,
+            110,
+            246
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            150,
+            160,
+            266,
+            274
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            298,
+            148,
+            532,
+            324
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            488,
+            218,
+            758,
+            390
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            922,
+            278,
+            960,
+            450
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 450,
+      "split": "evaluation",
+      "image": "frame_00450.jpg",
+      "image_sha256": "6c224aa56b5bb5df926ecef8b1ea4f574c44d08d49c0c6cc4addfcd54382c76e",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            88,
+            244
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            128,
+            158,
+            242,
+            266
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            264,
+            146,
+            492,
+            316
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            444,
+            214,
+            706,
+            372
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            802,
+            278,
+            960,
+            454
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 465,
+      "split": "evaluation",
+      "image": "frame_00465.jpg",
+      "image_sha256": "f72b99ce45ebba81fd5a0b3f2c90b9c89a7f36fc1e76db9b011f5cb8bf3aeecd",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            176,
+            68,
+            242
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            104,
+            158,
+            218,
+            264
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            230,
+            146,
+            458,
+            308
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            402,
+            212,
+            662,
+            360
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            730,
+            266,
+            952,
+            440
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 480,
+      "split": "evaluation",
+      "image": "frame_00480.jpg",
+      "image_sha256": "5a93d46ff188268be3e4d4b9aa36723fa039014433f45dbae36c7bdcc5fd141a",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            174,
+            48,
+            234
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            78,
+            156,
+            194,
+            260
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            200,
+            144,
+            418,
+            300
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            360,
+            208,
+            616,
+            350
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            666,
+            262,
+            876,
+            422
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            872,
+            294,
+            960,
+            450
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 495,
+      "split": "evaluation",
+      "image": "frame_00495.jpg",
+      "image_sha256": "6f6bea4c9d8b480a6afad6e5539f4f712622f69c5eb6f48f2189edf71cf706e7",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            174,
+            30,
+            232
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            56,
+            156,
+            170,
+            258
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            172,
+            142,
+            384,
+            296
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            320,
+            206,
+            572,
+            342
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            604,
+            256,
+            812,
+            408
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            798,
+            284,
+            960,
+            438
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 510,
+      "split": "evaluation",
+      "image": "frame_00510.jpg",
+      "image_sha256": "3b73bcce2cfe59337f2554565462d12223a5b6072088c7adb05a017e7f73afda",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            32,
+            156,
+            148,
+            258
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            142,
+            142,
+            350,
+            294
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            284,
+            206,
+            526,
+            338
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            550,
+            262,
+            756,
+            402
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            722,
+            276,
+            960,
+            432
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            898,
+            188,
+            960,
+            342
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 525,
+      "split": "evaluation",
+      "image": "frame_00525.jpg",
+      "image_sha256": "88d0b4e561c29ad118c795ccffe0bd7cd6ebfef5a1c05d37bbac10a2f1b80cd2",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            12,
+            156,
+            126,
+            256
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            114,
+            142,
+            320,
+            290
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            246,
+            204,
+            484,
+            332
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            492,
+            256,
+            698,
+            388
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            656,
+            270,
+            930,
+            422
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            836,
+            162,
+            960,
+            340
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 540,
+      "split": "evaluation",
+      "image": "frame_00540.jpg",
+      "image_sha256": "d379f3584f3b9df547586bfe29ab3305974ca856fe2c831fd21bc1ed49f5d63e",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            156,
+            104,
+            254
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            86,
+            142,
+            288,
+            288
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            208,
+            202,
+            444,
+            328
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            438,
+            252,
+            644,
+            380
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            596,
+            266,
+            866,
+            412
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            780,
+            150,
+            960,
+            330
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 555,
+      "split": "evaluation",
+      "image": "frame_00555.jpg",
+      "image_sha256": "181e824dd33bb680654567b770f0c7d1b4ccc614fce401926e3eead06f61742e",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            156,
+            82,
+            252
+          ],
+          "appearance": "carton",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            60,
+            142,
+            256,
+            284
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            170,
+            198,
+            402,
+            322
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            394,
+            244,
+            596,
+            370
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            544,
+            258,
+            804,
+            402
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            728,
+            146,
+            944,
+            322
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            860,
+            322,
+            960,
+            480
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 570,
+      "split": "evaluation",
+      "image": "frame_00570.jpg",
+      "image_sha256": "0c7ecdd1dd531bc5a0178778a492186e62a9a30025359ffae9019cb8d937ca86",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            156,
+            60,
+            250
+          ],
+          "appearance": "carton",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            34,
+            142,
+            226,
+            280
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            136,
+            194,
+            368,
+            300
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            350,
+            238,
+            548,
+            348
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            494,
+            244,
+            752,
+            388
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            682,
+            142,
+            888,
+            306
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            726,
+            282,
+            960,
+            470
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    },
+    {
+      "frame": 585,
+      "split": "evaluation",
+      "image": "frame_00585.jpg",
+      "image_sha256": "f0ec0b56882619412d054d58b5c7001a563b366d9c80bbefd0045245e600569c",
+      "objects": [
+        {
+          "bbox_xyxy": [
+            0,
+            156,
+            40,
+            250
+          ],
+          "appearance": "carton",
+          "ignore": true,
+          "ignore_reason": "heavily occluded or clipped parcel; uncertain visible extent"
+        },
+        {
+          "bbox_xyxy": [
+            6,
+            140,
+            196,
+            266
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            102,
+            188,
+            330,
+            292
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            308,
+            222,
+            500,
+            334
+          ],
+          "appearance": "white_carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            446,
+            230,
+            698,
+            366
+          ],
+          "appearance": "mixed_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            636,
+            140,
+            836,
+            296
+          ],
+          "appearance": "carton",
+          "ignore": false,
+          "ignore_reason": null
+        },
+        {
+          "bbox_xyxy": [
+            662,
+            278,
+            956,
+            448
+          ],
+          "appearance": "dark_wrapping",
+          "ignore": false,
+          "ignore_reason": null
+        }
+      ]
+    }
+  ]
+}

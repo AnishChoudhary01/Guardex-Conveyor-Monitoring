@@ -1,0 +1,47 @@
+{
+  "input": "data/input.mp4",
+  "reference_size": [960, 540],
+  "processing_width": 640,
+  "opencv_threads": 1,
+  "motion_direction": [-1, -0.15],
+  "stabilization": {
+    "model": "translation",
+    "background_polygons": [[[285,5],[390,5],[390,85],[285,85]], [[825,5],[950,5],[950,85],[825,85]], [[470,5],[560,5],[560,50],[470,50]]],
+    "validation_polygons": [[[110,5],[255,5],[255,70],[110,70]], [[650,5],[760,5],[760,55],[650,55]]],
+    "max_features": 160,
+    "min_features": 12,
+    "ransac_threshold_px": 1.5,
+    "max_reference_displacement_px": 100,
+    "max_fit_residual_px": 2.0
+  },
+  "roi": {
+    "parcel_polygon": [[0,90],[360,65],[960,60],[960,455],[0,250]],
+    "belt_polygon": [[0,105],[960,195],[960,455],[0,250]],
+    "exclude_polygons": [],
+    "belt_appearance_sample": {"frame": 180, "polygon": [[770,280],[940,310],[940,355],[770,325]]}
+  },
+  "detection": {
+    "appearance_distance": 25,
+    "reference_distance": 30,
+    "lightness_weight": 0.5,
+    "mog_history": 180,
+    "mog_variance_threshold": 25,
+    "temporal_lag": 3,
+    "temporal_threshold": 18,
+    "canny_thresholds": [35,100],
+    "close_kernel": [7,5],
+    "open_kernel": [3,3],
+    "min_area": 350,
+    "min_width": 12,
+    "min_height": 10,
+    "aspect_range": [0.18,8.0],
+    "min_fill": 0.15,
+    "nms_iou": 0.65,
+    "watershed_peak_fraction": 0.45,
+    "watershed_peak_spacing": 21
+  },
+  "evaluation": {"iou_threshold": 0.5, "ignore_prediction_coverage": 0.5},
+  "benchmark_repeats": 3,
+  "benchmark_warmup_frames": 20,
+  "selection_policy": "Pick parameters and classical candidate using tuning F1 only; evaluation is reporting only."
+}

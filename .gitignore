@@ -1,0 +1,30 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets; keep example configuration
+.env
+.env.*
+!.env.example
+
+# Original footage
+/data/*.mp4
+/data/*.avi
+/data/*.mov
+/data/*.mkv
+
+# Extracted annotation images; retain annotation JSON
+/data/annotations/phase2/*.jpg
+
+# Generated report images, videos, and background templates
+/reports/**/*.jpg
+/reports/**/*.png
+/reports/**/*.mp4
+/reports/**/*.npz
+
+# Operating-system files
+.DS_Store
+Thumbs.db

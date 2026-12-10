@@ -1,0 +1,62 @@
+{
+  "frames_processed": 607,
+  "trial_roi_vertices": [
+    [
+      0,
+      70
+    ],
+    [
+      959,
+      125
+    ],
+    [
+      959,
+      475
+    ],
+    [
+      0,
+      270
+    ]
+  ],
+  "probe_component_counts_not_object_counts": [
+    {
+      "frame": 55,
+      "HSV brown only_components_area_ge_400": 8,
+      "Adaptive threshold_components_area_ge_400": 25,
+      "MOG2 foreground_components_area_ge_400": 5
+    },
+    {
+      "frame": 165,
+      "HSV brown only_components_area_ge_400": 6,
+      "Adaptive threshold_components_area_ge_400": 24,
+      "MOG2 foreground_components_area_ge_400": 7
+    },
+    {
+      "frame": 331,
+      "HSV brown only_components_area_ge_400": 6,
+      "Adaptive threshold_components_area_ge_400": 21,
+      "MOG2 foreground_components_area_ge_400": 14
+    },
+    {
+      "frame": 496,
+      "HSV brown only_components_area_ge_400": 7,
+      "Adaptive threshold_components_area_ge_400": 19,
+      "MOG2 foreground_components_area_ge_400": 9
+    }
+  ],
+  "background_patch_xywh": [
+    300,
+    5,
+    150,
+    125
+  ],
+  "background_sample_interval_frames": 15,
+  "background_valid_pairs": 40,
+  "background_pair_median_dx_dy_pixels": [
+    -0.4204690456390381,
+    1.3204479217529297
+  ],
+  "background_pair_shift_norm_p95_pixels": 3.4891987046970336,
+  "background_feature_residual_median_pixels": 0.09224062412977219,
+  "limitations": "Exploratory thresholds only. No labels, accuracy, or production detector. Background motion uses one patch, not full camera calibration."
+}

@@ -1,0 +1,13 @@
+{
+  "annotation_images_hash_verified": 40,
+  "config_and_annotation_hashes_match_evaluation": true,
+  "local_report_links_valid": true,
+  "comparison_images": 320,
+  "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 29.97,
+    "frame_count": 607
+  },
+  "input_sha256": "bebbb7a8082c2442a9685d406d70d51e0380d5ff39ab613c25921decd55dc9a9"
+}

@@ -1,0 +1,360 @@
+{
+  "stabilization_models": [
+    {
+      "model": "translation",
+      "invalid_fits": 148,
+      "residual_px": {
+        "mean": 0.8952736854553223,
+        "median": 1.0493731498718262,
+        "p95": 1.5777404308319092,
+        "max": 1.6364479064941406
+      },
+      "before_px": {
+        "mean": 4.957328001658122,
+        "median": 5.170401096343994,
+        "p95": 9.248464727401734,
+        "max": 9.701582908630371
+      }
+    },
+    {
+      "model": "similarity",
+      "invalid_fits": 0,
+      "residual_px": {
+        "mean": 0.8382506955128449,
+        "median": 0.9951784014701843,
+        "p95": 1.2870278835296631,
+        "max": 1.312909483909607
+      },
+      "before_px": {
+        "mean": 22.6906779729403,
+        "median": 25.07732582092285,
+        "p95": 37.70237808227539,
+        "max": 38.421451568603516
+      }
+    }
+  ],
+  "appearance_search": [
+    {
+      "appearance_distance": 18,
+      "tp": 0,
+      "fp": 2,
+      "fn": 77,
+      "merged_detections": 2,
+      "duplicate_detections": 0,
+      "ignored_predictions": 0,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_matched_iou": null,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 0,
+          "total": 39,
+          "recall": 0.0
+        },
+        "blue_wrapping": {
+          "matched": 0,
+          "total": 25,
+          "recall": 0.0
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "appearance_distance": 25,
+      "tp": 0,
+      "fp": 4,
+      "fn": 77,
+      "merged_detections": 1,
+      "duplicate_detections": 0,
+      "ignored_predictions": 0,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_matched_iou": null,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 0,
+          "total": 39,
+          "recall": 0.0
+        },
+        "blue_wrapping": {
+          "matched": 0,
+          "total": 25,
+          "recall": 0.0
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "appearance_distance": 32,
+      "tp": 4,
+      "fp": 27,
+      "fn": 73,
+      "merged_detections": 11,
+      "duplicate_detections": 0,
+      "ignored_predictions": 0,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.12903225806451613,
+      "recall": 0.05194805194805195,
+      "f1": 0.07407407407407407,
+      "mean_matched_iou": 0.6663119128740115,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 2,
+          "total": 39,
+          "recall": 0.05128205128205128
+        },
+        "blue_wrapping": {
+          "matched": 2,
+          "total": 25,
+          "recall": 0.08
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    }
+  ],
+  "method_selection": [
+    {
+      "method": "mog2",
+      "tp": 1,
+      "fp": 22,
+      "fn": 76,
+      "merged_detections": 10,
+      "duplicate_detections": 0,
+      "ignored_predictions": 2,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.043478260869565216,
+      "recall": 0.012987012987012988,
+      "f1": 0.02,
+      "mean_matched_iou": 0.6650465780778549,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 0,
+          "total": 39,
+          "recall": 0.0
+        },
+        "blue_wrapping": {
+          "matched": 1,
+          "total": 25,
+          "recall": 0.04
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "method": "temporal",
+      "tp": 4,
+      "fp": 28,
+      "fn": 73,
+      "merged_detections": 16,
+      "duplicate_detections": 0,
+      "ignored_predictions": 2,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.125,
+      "recall": 0.05194805194805195,
+      "f1": 0.07339449541284404,
+      "mean_matched_iou": 0.5357313015584848,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 3,
+          "total": 39,
+          "recall": 0.07692307692307693
+        },
+        "blue_wrapping": {
+          "matched": 1,
+          "total": 25,
+          "recall": 0.04
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "method": "edges",
+      "tp": 0,
+      "fp": 0,
+      "fn": 77,
+      "merged_detections": 0,
+      "duplicate_detections": 0,
+      "ignored_predictions": 0,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_matched_iou": null,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 0,
+          "total": 39,
+          "recall": 0.0
+        },
+        "blue_wrapping": {
+          "matched": 0,
+          "total": 25,
+          "recall": 0.0
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "method": "appearance",
+      "tp": 4,
+      "fp": 27,
+      "fn": 73,
+      "merged_detections": 11,
+      "duplicate_detections": 0,
+      "ignored_predictions": 0,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.12903225806451613,
+      "recall": 0.05194805194805195,
+      "f1": 0.07407407407407407,
+      "mean_matched_iou": 0.6663119128740115,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 2,
+          "total": 39,
+          "recall": 0.05128205128205128
+        },
+        "blue_wrapping": {
+          "matched": 2,
+          "total": 25,
+          "recall": 0.08
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "method": "fusion",
+      "tp": 2,
+      "fp": 12,
+      "fn": 75,
+      "merged_detections": 5,
+      "duplicate_detections": 0,
+      "ignored_predictions": 0,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.14285714285714285,
+      "recall": 0.025974025974025976,
+      "f1": 0.04395604395604396,
+      "mean_matched_iou": 0.6103677159381022,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 0,
+          "total": 39,
+          "recall": 0.0
+        },
+        "blue_wrapping": {
+          "matched": 2,
+          "total": 25,
+          "recall": 0.08
+        },
+        "carton": {
+          "matched": 0,
+          "total": 13,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "method": "fusion_watershed",
+      "tp": 3,
+      "fp": 15,
+      "fn": 74,
+      "merged_detections": 6,
+      "duplicate_detections": 0,
+      "ignored_predictions": 0,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.16666666666666666,
+      "recall": 0.03896103896103896,
+      "f1": 0.06315789473684211,
+      "mean_matched_iou": 0.6995063255773698,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 0,
+          "total": 39,
+          "recall": 0.0
+        },
+        "blue_wrapping": {
+          "matched": 2,
+          "total": 25,
+          "recall": 0.08
+        },
+        "carton": {
+          "matched": 1,
+          "total": 13,
+          "recall": 0.07692307692307693
+        }
+      }
+    },
+    {
+      "method": "mog2_unstabilized",
+      "tp": 5,
+      "fp": 43,
+      "fn": 72,
+      "merged_detections": 7,
+      "duplicate_detections": 0,
+      "ignored_predictions": 3,
+      "ground_truth": 77,
+      "frames": 13,
+      "precision": 0.10416666666666667,
+      "recall": 0.06493506493506493,
+      "f1": 0.08,
+      "mean_matched_iou": 0.6256711534545664,
+      "recall_by_appearance": {
+        "dark_wrapping": {
+          "matched": 1,
+          "total": 39,
+          "recall": 0.02564102564102564
+        },
+        "blue_wrapping": {
+          "matched": 3,
+          "total": 25,
+          "recall": 0.12
+        },
+        "carton": {
+          "matched": 1,
+          "total": 13,
+          "recall": 0.07692307692307693
+        }
+      }
+    }
+  ]
+}

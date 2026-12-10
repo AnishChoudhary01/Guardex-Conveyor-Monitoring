@@ -1,0 +1,502 @@
+{
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+    "logical_cpus": 4,
+    "physical_ram_bytes": 8358518784,
+    "python": "3.12.6",
+    "opencv": "4.14.0",
+    "numpy": "2.5.5",
+    "opencv_threads": 1,
+    "hardware_type": "host Windows CPU; not an edge-device benchmark"
+  },
+  "methods": {
+    "mog2": [
+      {
+        "method": "mog2",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 6.45671976090439,
+            "median": 6.381799990776926,
+            "p95": 10.026930004823939,
+            "max": 18.650799989700317
+          },
+          "estimate_ms": {
+            "mean": 27.304734752292934,
+            "median": 24.780999985523522,
+            "p95": 42.211400001542636,
+            "max": 254.87010000506416
+          },
+          "warp_ms": {
+            "mean": 3.681834412300785,
+            "median": 3.5969000309705734,
+            "p95": 5.928810004843396,
+            "max": 13.807899958919734
+          },
+          "detect_ms": {
+            "mean": 19.50747189108041,
+            "median": 19.18989996192977,
+            "p95": 28.951589990174394,
+            "max": 80.51119995070621
+          },
+          "compute_ms": {
+            "mean": 56.95076081657852,
+            "median": 55.028999981004745,
+            "p95": 78.96787996869534,
+            "max": 297.8282999829389
+          },
+          "compute_fps": 17.55902793328263,
+          "decode_compute_ms": {
+            "mean": 60.80302691544855,
+            "median": 58.80609998712316,
+            "p95": 85.68880002712828,
+            "max": 302.8496999759227
+          },
+          "decode_compute_fps": 16.446549632974353
+        },
+        "wall_seconds_including_diagnostics_and_io": 37.626462700020056,
+        "cpu_seconds_including_diagnostics_and_io": 35.671875
+      }
+    ],
+    "temporal": [
+      {
+        "method": "temporal",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 5.500686712014875,
+            "median": 5.181900050956756,
+            "p95": 8.240290009416638,
+            "max": 67.59080005576834
+          },
+          "estimate_ms": {
+            "mean": 22.420508688370486,
+            "median": 18.38230004068464,
+            "p95": 41.88691000454128,
+            "max": 247.82889999914914
+          },
+          "warp_ms": {
+            "mean": 2.8371562189866792,
+            "median": 2.5180000229738653,
+            "p95": 4.683950002072379,
+            "max": 39.12299999501556
+          },
+          "detect_ms": {
+            "mean": 2.367077342466986,
+            "median": 2.076399978250265,
+            "p95": 4.204970010323441,
+            "max": 20.247099979314953
+          },
+          "compute_ms": {
+            "mean": 33.12542896183903,
+            "median": 28.432600025553256,
+            "p95": 57.32823996804649,
+            "max": 285.17559997271746
+          },
+          "compute_fps": 30.18828831324764,
+          "decode_compute_ms": {
+            "mean": 36.392138331745365,
+            "median": 31.64849994936958,
+            "p95": 62.891289987601326,
+            "max": 288.3000000147149
+          },
+          "decode_compute_fps": 27.478462267980724
+        },
+        "wall_seconds_including_diagnostics_and_io": 22.214940699981526,
+        "cpu_seconds_including_diagnostics_and_io": 22.59375
+      }
+    ],
+    "edges": [
+      {
+        "method": "edges",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 6.037640204657904,
+            "median": 5.752900033257902,
+            "p95": 8.957740035839375,
+            "max": 85.86380002088845
+          },
+          "estimate_ms": {
+            "mean": 22.706282964877442,
+            "median": 21.993400005158037,
+            "p95": 34.264369995798916,
+            "max": 128.1145999673754
+          },
+          "warp_ms": {
+            "mean": 2.932216864126041,
+            "median": 2.693299960810691,
+            "p95": 5.13986003352329,
+            "max": 9.378399990964681
+          },
+          "detect_ms": {
+            "mean": 4.887795570588891,
+            "median": 4.72339999396354,
+            "p95": 7.218220015056426,
+            "max": 60.613100009504706
+          },
+          "compute_ms": {
+            "mean": 36.563935604250275,
+            "median": 34.95860000839457,
+            "p95": 51.56608002143911,
+            "max": 196.6406999854371
+          },
+          "compute_fps": 27.34935349475229,
+          "decode_compute_ms": {
+            "mean": 40.000341055808455,
+            "median": 38.066300039645284,
+            "p95": 55.88872000807895,
+            "max": 202.89260003482923
+          },
+          "decode_compute_fps": 24.999786841937187
+        },
+        "wall_seconds_including_diagnostics_and_io": 24.262309499958064,
+        "cpu_seconds_including_diagnostics_and_io": 25.15625
+      }
+    ],
+    "appearance": [
+      {
+        "method": "appearance",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 11.840077172417441,
+            "median": 6.624900037422776,
+            "p95": 34.07116000307721,
+            "max": 198.31770000746474
+          },
+          "estimate_ms": {
+            "mean": 54.98399795637921,
+            "median": 24.95759999146685,
+            "p95": 163.69473001686845,
+            "max": 1509.5795000088401
+          },
+          "warp_ms": {
+            "mean": 6.4700226571364885,
+            "median": 3.634000022429973,
+            "p95": 17.550880002090697,
+            "max": 180.10299996240065
+          },
+          "detect_ms": {
+            "mean": 38.86308279554828,
+            "median": 20.916400011628866,
+            "p95": 122.79890000354446,
+            "max": 1734.8318000440486
+          },
+          "compute_ms": {
+            "mean": 112.15718058148141,
+            "median": 56.737199949566275,
+            "p95": 350.69141000858406,
+            "max": 2343.4711000300013
+          },
+          "compute_fps": 8.916058649258813,
+          "decode_compute_ms": {
+            "mean": 118.42681754922282,
+            "median": 60.60910003725439,
+            "p95": 372.26550995837664,
+            "max": 2368.4326000511646
+          },
+          "decode_compute_fps": 8.4440333760076
+        },
+        "wall_seconds_including_diagnostics_and_io": 71.3212835000013,
+        "cpu_seconds_including_diagnostics_and_io": 36.25
+      }
+    ],
+    "reference": [
+      {
+        "method": "reference",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 8.023172571245276,
+            "median": 6.5045999945141375,
+            "p95": 17.203770007472453,
+            "max": 59.68479998409748
+          },
+          "estimate_ms": {
+            "mean": 32.49942163720225,
+            "median": 26.663500000722706,
+            "p95": 76.24348999233916,
+            "max": 194.8662000359036
+          },
+          "warp_ms": {
+            "mean": 4.299657581254262,
+            "median": 3.4256000071763992,
+            "p95": 8.331389987142739,
+            "max": 55.89650000911206
+          },
+          "detect_ms": {
+            "mean": 36.388397275004536,
+            "median": 29.97549995779991,
+            "p95": 74.63348998571745,
+            "max": 582.5901000062004
+          },
+          "compute_ms": {
+            "mean": 81.21064906470633,
+            "median": 66.61209999583662,
+            "p95": 187.0970400399508,
+            "max": 655.1174999913201
+          },
+          "compute_fps": 12.31365604778295,
+          "decode_compute_ms": {
+            "mean": 85.85016184079491,
+            "median": 71.02229993324727,
+            "p95": 208.41450004372652,
+            "max": 665.573000034783
+          },
+          "decode_compute_fps": 11.648201687196035
+        },
+        "wall_seconds_including_diagnostics_and_io": 52.89920239994535,
+        "cpu_seconds_including_diagnostics_and_io": 41.9375
+      }
+    ],
+    "fusion": [
+      {
+        "method": "fusion",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 6.90488142990293,
+            "median": 6.553899962455034,
+            "p95": 11.175129981711498,
+            "max": 37.163899978622794
+          },
+          "estimate_ms": {
+            "mean": 28.49977086978414,
+            "median": 24.759499996434897,
+            "p95": 46.69005000614558,
+            "max": 879.6882000169717
+          },
+          "warp_ms": {
+            "mean": 3.9768385009925806,
+            "median": 3.1549999839626253,
+            "p95": 5.6196299847215405,
+            "max": 274.26350000314415
+          },
+          "detect_ms": {
+            "mean": 50.66529608187242,
+            "median": 45.52659997716546,
+            "p95": 70.91266998322676,
+            "max": 778.2162000075914
+          },
+          "compute_ms": {
+            "mean": 90.04678688255207,
+            "median": 79.9249000265263,
+            "p95": 129.85939998761742,
+            "max": 1120.3151000081562
+          },
+          "compute_fps": 11.105337953971627,
+          "decode_compute_ms": {
+            "mean": 93.62061346010059,
+            "median": 82.35280000371858,
+            "p95": 133.64575002342457,
+            "max": 1128.667699988
+          },
+          "decode_compute_fps": 10.681408324953798
+        },
+        "wall_seconds_including_diagnostics_and_io": 56.67020150000462,
+        "cpu_seconds_including_diagnostics_and_io": 50.203125
+      }
+    ],
+    "fusion_watershed": [
+      {
+        "method": "fusion_watershed",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 7.791999489004729,
+            "median": 6.494500034023076,
+            "p95": 12.248920026468104,
+            "max": 352.64410002855584
+          },
+          "estimate_ms": {
+            "mean": 30.90482879012785,
+            "median": 22.855599992908537,
+            "p95": 57.0947199652437,
+            "max": 325.03340003313497
+          },
+          "warp_ms": {
+            "mean": 3.8040982949225395,
+            "median": 3.4152999869547784,
+            "p95": 7.534129999112329,
+            "max": 29.23939999891445
+          },
+          "detect_ms": {
+            "mean": 64.22594429405876,
+            "median": 54.9658999661915,
+            "p95": 107.16361000668233,
+            "max": 1229.2961000348441
+          },
+          "compute_ms": {
+            "mean": 106.72687086811388,
+            "median": 86.2788000376895,
+            "p95": 181.92457000841367,
+            "max": 1403.9857999887317
+          },
+          "compute_fps": 9.369711599956256,
+          "decode_compute_ms": {
+            "mean": 111.63632912911139,
+            "median": 90.99280001828447,
+            "p95": 191.17428999743416,
+            "max": 1421.0565999965183
+          },
+          "decode_compute_fps": 8.957657491975255
+        },
+        "wall_seconds_including_diagnostics_and_io": 68.04563360003522,
+        "cpu_seconds_including_diagnostics_and_io": 55.875
+      },
+      {
+        "method": "fusion_watershed",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 7.710316013568597,
+            "median": 7.026700011920184,
+            "p95": 12.75966000976041,
+            "max": 78.57239997247234
+          },
+          "estimate_ms": {
+            "mean": 31.87811022116271,
+            "median": 27.174499991815537,
+            "p95": 51.91709999926384,
+            "max": 225.95940000610426
+          },
+          "warp_ms": {
+            "mean": 4.337327087574101,
+            "median": 3.661199996713549,
+            "p95": 8.219770010327919,
+            "max": 46.611799974925816
+          },
+          "detect_ms": {
+            "mean": 72.64877563827152,
+            "median": 65.63789997017011,
+            "p95": 119.5080200152005,
+            "max": 1109.9640000029467
+          },
+          "compute_ms": {
+            "mean": 116.57452896057693,
+            "median": 108.51400002138689,
+            "p95": 197.6372300006911,
+            "max": 1177.2548999870196
+          },
+          "compute_fps": 8.578203222576855,
+          "decode_compute_ms": {
+            "mean": 121.02947291234679,
+            "median": 112.54530004225671,
+            "p95": 207.87917997804425,
+            "max": 1185.4924999643117
+          },
+          "decode_compute_fps": 8.262450260559511
+        },
+        "wall_seconds_including_diagnostics_and_io": 74.08626469998853,
+        "cpu_seconds_including_diagnostics_and_io": 60.125
+      },
+      {
+        "method": "fusion_watershed",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 5.766342248286881,
+            "median": 5.605799960903823,
+            "p95": 8.61418998683802,
+            "max": 33.3669000538066
+          },
+          "estimate_ms": {
+            "mean": 22.160653662320474,
+            "median": 20.658199966419488,
+            "p95": 38.38010000763459,
+            "max": 61.265200027264655
+          },
+          "warp_ms": {
+            "mean": 2.827527599145057,
+            "median": 2.6236000121571124,
+            "p95": 5.137350020231679,
+            "max": 11.502599983941764
+          },
+          "detect_ms": {
+            "mean": 49.48906695075156,
+            "median": 44.51760003576055,
+            "p95": 71.09979998203924,
+            "max": 242.87920002825558
+          },
+          "compute_ms": {
+            "mean": 80.24359046050397,
+            "median": 72.36170000396669,
+            "p95": 119.79027998750094,
+            "max": 263.2228000438772
+          },
+          "compute_fps": 12.462054529977715,
+          "decode_compute_ms": {
+            "mean": 83.70897972665162,
+            "median": 75.47919999342412,
+            "p95": 124.69328001025133,
+            "max": 266.2378000677563
+          },
+          "decode_compute_fps": 11.946149663578037
+        },
+        "wall_seconds_including_diagnostics_and_io": 50.75786810001591,
+        "cpu_seconds_including_diagnostics_and_io": 49.125
+      }
+    ],
+    "mog2_unstabilized": [
+      {
+        "method": "mog2_unstabilized",
+        "frames": 607,
+        "invalid_camera_fits": 0,
+        "timing": {
+          "resize_ms": {
+            "mean": 5.733772232141694,
+            "median": 5.360000010114163,
+            "p95": 7.888510002521789,
+            "max": 119.35160000575706
+          },
+          "estimate_ms": {
+            "mean": 0.05965110658647356,
+            "median": 0.040000013541430235,
+            "p95": 0.24683001684024924,
+            "max": 0.5003999685868621
+          },
+          "warp_ms": {
+            "mean": 2.6940395241465223,
+            "median": 2.4648000253364444,
+            "p95": 4.091890045674515,
+            "max": 47.88900003768504
+          },
+          "detect_ms": {
+            "mean": 18.20602623503449,
+            "median": 17.76140002766624,
+            "p95": 26.10182001371867,
+            "max": 66.0669999779202
+          },
+          "compute_ms": {
+            "mean": 26.69348909790918,
+            "median": 25.69239999866113,
+            "p95": 36.910340003669255,
+            "max": 219.59200000856072
+          },
+          "compute_fps": 37.462318857309924,
+          "decode_compute_ms": {
+            "mean": 30.171042589234343,
+            "median": 29.0040000109002,
+            "p95": 41.55756002874113,
+            "max": 222.09649998694658
+          },
+          "decode_compute_fps": 33.144363408801155
+        },
+        "wall_seconds_including_diagnostics_and_io": 18.292053600016516,
+        "cpu_seconds_including_diagnostics_and_io": 19.90625
+      }
+    ]
+  },
+  "notes": "Sequential file decode plus resize/background estimation/cropped warp/detection; excludes initialization, first 20 frames, held-out diagnostics, overlays and encoding. Three runs of the chosen method, one full replay of each baseline; desktop host only."
+}
